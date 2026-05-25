@@ -1,0 +1,2484 @@
+{
+  "credibilityAgentVersion": "v1",
+  "generatedAt": "2026-05-21T08:53:43.709Z",
+  "date": "2026-05-21",
+  "batch": "2030",
+  "summary": {
+    "A": 39,
+    "B": 35,
+    "C": 25,
+    "D": 0,
+    "unknown": 0,
+    "blockedTopObservation": 18
+  },
+  "items": [
+    {
+      "title": "阿里云重磅发布金融级智能体平台点金",
+      "url": "https://36kr.com/newsflashes/3818802171921538?f=rss",
+      "sourceName": "36氪快讯",
+      "sourcePriority": "P4",
+      "sourceType": "community",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "社区/社媒线索，只能继续观察",
+      "sourceQuality": "社区/社媒/低优先级线索",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要官方源、权威媒体或明确原始链接交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能单独支撑确定事实，不能直接进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "P4 来源默认不能进入 Top3，只能作为继续观察线索"
+    },
+    {
+      "title": "Alphabet斥资150亿美元在密苏里州新建数据中心",
+      "url": "https://36kr.com/newsflashes/3818799926707329?f=rss",
+      "sourceName": "36氪快讯",
+      "sourcePriority": "P4",
+      "sourceType": "community",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "社区/社媒线索，只能继续观察",
+      "sourceQuality": "社区/社媒/低优先级线索",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要官方源、权威媒体或明确原始链接交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能单独支撑确定事实，不能直接进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "P4 来源默认不能进入 Top3，只能作为继续观察线索"
+    },
+    {
+      "title": "福莱蒽特：拟不超8.5亿元采购IT设备及服务器",
+      "url": "https://36kr.com/newsflashes/3818797691798400?f=rss",
+      "sourceName": "36氪快讯",
+      "sourcePriority": "P4",
+      "sourceType": "community",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "社区/社媒线索，只能继续观察",
+      "sourceQuality": "社区/社媒/低优先级线索",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要官方源、权威媒体或明确原始链接交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能单独支撑确定事实，不能直接进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "P4 来源默认不能进入 Top3，只能作为继续观察线索"
+    },
+    {
+      "title": "今年前4个月中俄贸易达852亿美元，同比增长19.7%",
+      "url": "https://36kr.com/newsflashes/3818770697569155?f=rss",
+      "sourceName": "36氪快讯",
+      "sourcePriority": "P4",
+      "sourceType": "community",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "社区/社媒线索，只能继续观察",
+      "sourceQuality": "社区/社媒/低优先级线索",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要官方源、权威媒体或明确原始链接交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能单独支撑确定事实，不能直接进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "P4 来源默认不能进入 Top3，只能作为继续观察线索"
+    },
+    {
+      "title": "开场致辞 从技术狂欢到价值深水区 | 2026AI Partner·北京亦庄AI+产业大会",
+      "url": "https://36kr.com/p/3818651789182080?f=rss",
+      "sourceName": "36氪 AI",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "国内科技媒体报道，重大结论需交叉验证",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "涉及融资、参数、性能、首个、重大突破或具体数字，需交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能把单一国内媒体转述写成确定事实"
+        ]
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": "P3 来源涉及高风险表述或具体数字，需交叉验证后才可进入重点"
+    },
+    {
+      "title": "游戏开发门槛被AI大幅降低",
+      "url": "https://x.com/AYi_AInotes/status/2057371332359201103",
+      "sourceName": "AIHOT Virxact Selected",
+      "sourcePriority": "P2",
+      "sourceType": "curated_aggregator",
+      "originalSource": "X：阿易 AI Notes (@AYi_AInotes)",
+      "originalUrl": "https://x.com/AYi_AInotes/status/2057371332359201103",
+      "originalSourcePriority": "P4",
+      "factCredibility": "C",
+      "factStatus": "社区线索，只能继续观察",
+      "sourceQuality": "精选聚合源 / 社区或专家博客",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "originalSource 属于社区/社媒/个人来源，只能作为线索"
+    },
+    {
+      "title": "谷歌高级副总裁曼尼卡：AI短期内不会摧毁就业市场",
+      "url": "https://www.ithome.com/0/953/469.htm",
+      "sourceName": "AIHOT Virxact Selected",
+      "sourcePriority": "P2",
+      "sourceType": "curated_aggregator",
+      "originalSource": "IT之家（RSS）",
+      "originalUrl": "https://www.ithome.com/0/953/469.htm",
+      "originalSourcePriority": "P3",
+      "factCredibility": "C",
+      "factStatus": "国内媒体报道，重大结论需交叉验证",
+      "sourceQuality": "精选聚合源 / 国内媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "AIHOT 发现该线索，原始来源层级为 P3"
+        ],
+        "needsVerification": [
+          "涉及融资、参数、性能、首个或具体数字时必须交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能单靠 AIHOT 或单一国内媒体写成确定结论"
+        ]
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": "originalSource 属于国内媒体，重大结论需交叉验证"
+    },
+    {
+      "title": "上海交大AI教授亲授：半天带你拆解Agent底层逻辑",
+      "url": "https://www.qbitai.com/2026/05/421697.html",
+      "sourceName": "量子位",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "国内科技媒体报道",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "行业影响和实际产品边界仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": ""
+    },
+    {
+      "title": "得场景者得AI天下，出行赛道跑出了一家值得关注的数据玩家",
+      "url": "https://www.qbitai.com/2026/05/421694.html",
+      "sourceName": "量子位",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "国内科技媒体报道",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "行业影响和实际产品边界仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": ""
+    },
+    {
+      "title": "520当天400万AI人，都在量子位听这近20场演讲&对谈｜第四届中国AIGC产业峰会",
+      "url": "https://www.qbitai.com/2026/05/421691.html",
+      "sourceName": "量子位",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "国内科技媒体报道，重大结论需交叉验证",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "涉及融资、参数、性能、首个、重大突破或具体数字，需交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能把单一国内媒体转述写成确定事实"
+        ]
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": "P3 来源涉及高风险表述或具体数字，需交叉验证后才可进入重点"
+    },
+    {
+      "title": "顺丰邮政仓库干活的机器人，顺手拿了个具身高考第一",
+      "url": "https://www.qbitai.com/2026/05/420918.html",
+      "sourceName": "量子位",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "国内科技媒体报道",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "行业影响和实际产品边界仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": ""
+    },
+    {
+      "title": "Intuit将裁员逾3000人，以重新聚焦人工智能",
+      "url": "https://techcrunch.com/2026/05/20/intuit-to-lay-off-over-3000-employees-to-refocus-on-ai",
+      "sourceName": "AIHOT Virxact Selected",
+      "sourcePriority": "P2",
+      "sourceType": "curated_aggregator",
+      "originalSource": "Hacker News 热门（buzzing.cc 中文翻译）",
+      "originalUrl": "https://techcrunch.com/2026/05/20/intuit-to-lay-off-over-3000-employees-to-refocus-on-ai",
+      "originalSourcePriority": "P4",
+      "factCredibility": "C",
+      "factStatus": "社区线索，只能继续观察",
+      "sourceQuality": "精选聚合源 / 社区或专家博客",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "originalSource 属于社区/社媒/个人来源，只能作为线索"
+    },
+    {
+      "title": "Position: Let's Develop Data Probes to Fundamentally Understand How Data Affects LLM Performance",
+      "url": "https://arxiv.org/abs/2605.18801",
+      "sourceName": "arXiv cs.AI",
+      "sourcePriority": "P2",
+      "sourceType": "research_ecosystem",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "AIHOT Virxact 来源不足，仅作线索",
+      "sourceQuality": "精选聚合源 / 未识别原始来源",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "AIHOT 缺少可识别原始来源或原始来源层级 unknown"
+    },
+    {
+      "title": "Operationalizing Document AI: A Microservice Architecture for OCR and LLM Pipelines in Production",
+      "url": "https://arxiv.org/abs/2605.18818",
+      "sourceName": "arXiv cs.AI",
+      "sourcePriority": "P2",
+      "sourceType": "research_ecosystem",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "AIHOT Virxact 来源不足，仅作线索",
+      "sourceQuality": "精选聚合源 / 未识别原始来源",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "AIHOT 缺少可识别原始来源或原始来源层级 unknown"
+    },
+    {
+      "title": "Evaluating the Utility of Personal Health Records in Personalized Health AI",
+      "url": "https://arxiv.org/abs/2605.18937",
+      "sourceName": "arXiv cs.AI",
+      "sourcePriority": "P2",
+      "sourceType": "research_ecosystem",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "AIHOT Virxact 来源不足，仅作线索",
+      "sourceQuality": "精选聚合源 / 未识别原始来源",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "AIHOT 缺少可识别原始来源或原始来源层级 unknown"
+    },
+    {
+      "title": "Learn-by-Wire Training Control Governance: Bounded Autonomous Training Under Stress for Stability and Efficiency",
+      "url": "https://arxiv.org/abs/2605.19008",
+      "sourceName": "arXiv cs.AI",
+      "sourcePriority": "P2",
+      "sourceType": "research_ecosystem",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "AIHOT Virxact 来源不足，仅作线索",
+      "sourceQuality": "精选聚合源 / 未识别原始来源",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "AIHOT 缺少可识别原始来源或原始来源层级 unknown"
+    },
+    {
+      "title": "9亿次点击背后，AI应用的真实江湖｜2026中国AI应用全景图谱报告",
+      "url": "https://36kr.com/p/3818450346738823?f=rss",
+      "sourceName": "36氪 AI",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "重大财务/资本信息需交叉验证",
+      "sourceQuality": "非 P0/P1 原始来源",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "涉及金额、融资、并购、IPO、估值、收入或盈利预测，必须回查官方公告或 P1 原始报道"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能直接写成确定事实，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "重大金额、IPO、融资、估值或盈利信息缺少 P0/P1 原始来源，需交叉验证"
+    },
+    {
+      "title": "In SpaceX’s IPO, Elon Musk is a risk factor",
+      "url": "https://www.theverge.com/science/935102/spacex-ipo-elon-musk-tesla-cybertruck-xai-risk-factor",
+      "sourceName": "The Verge AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "首部100%AI生成电影亮相戛纳，剑指2026院线",
+      "url": "https://x.com/Kling_ai/status/2057295321831539054",
+      "sourceName": "AIHOT Virxact Selected",
+      "sourcePriority": "P2",
+      "sourceType": "curated_aggregator",
+      "originalSource": "X：可灵 Kling AI (@Kling_ai)",
+      "originalUrl": "https://x.com/Kling_ai/status/2057295321831539054",
+      "originalSourcePriority": "P4",
+      "factCredibility": "C",
+      "factStatus": "社区线索，只能继续观察",
+      "sourceQuality": "精选聚合源 / 社区或专家博客",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "originalSource 属于社区/社媒/个人来源，只能作为线索"
+    },
+    {
+      "title": "16款产品入选，2026「焦点」产品计划618特别版重磅发布",
+      "url": "https://36kr.com/p/3818418722734977?f=rss",
+      "sourceName": "36氪 AI",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "国内科技媒体报道，重大结论需交叉验证",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "涉及融资、参数、性能、首个、重大突破或具体数字，需交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能把单一国内媒体转述写成确定事实"
+        ]
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": "P3 来源涉及高风险表述或具体数字，需交叉验证后才可进入重点"
+    },
+    {
+      "title": "商汤连续十年领跑中国计算机视觉市场",
+      "url": "https://x.com/SenseTime_AI/status/2057289342654300586",
+      "sourceName": "AIHOT Virxact Selected",
+      "sourcePriority": "P2",
+      "sourceType": "curated_aggregator",
+      "originalSource": "X：商汤 SenseTime (@SenseTime_AI)",
+      "originalUrl": "https://x.com/SenseTime_AI/status/2057289342654300586",
+      "originalSourcePriority": "P4",
+      "factCredibility": "C",
+      "factStatus": "社区线索，只能继续观察",
+      "sourceQuality": "精选聚合源 / 社区或专家博客",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "originalSource 属于社区/社媒/个人来源，只能作为线索"
+    },
+    {
+      "title": "开源Suno技能：一键生成任意风格AI音乐",
+      "url": "https://x.com/vista8/status/2057287459759698400",
+      "sourceName": "AIHOT Virxact Selected",
+      "sourcePriority": "P2",
+      "sourceType": "curated_aggregator",
+      "originalSource": "X：Vista (@vista8)",
+      "originalUrl": "https://x.com/vista8/status/2057287459759698400",
+      "originalSourcePriority": "P4",
+      "factCredibility": "C",
+      "factStatus": "社区线索，只能继续观察",
+      "sourceQuality": "精选聚合源 / 社区或专家博客",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "originalSource 属于社区/社媒/个人来源，只能作为线索"
+    },
+    {
+      "title": "FSD正式登陆中国大陆市场",
+      "url": "https://x.com/xiaohu/status/2057279976467218765",
+      "sourceName": "AIHOT Virxact Selected",
+      "sourcePriority": "P2",
+      "sourceType": "curated_aggregator",
+      "originalSource": "X：小互 (@xiaohu)",
+      "originalUrl": "https://x.com/xiaohu/status/2057279976467218765",
+      "originalSourcePriority": "P4",
+      "factCredibility": "C",
+      "factStatus": "社区线索，只能继续观察",
+      "sourceQuality": "精选聚合源 / 社区或专家博客",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "originalSource 属于社区/社媒/个人来源，只能作为线索"
+    },
+    {
+      "title": "刚刚，马斯克公开SpaceX招股书！",
+      "url": "https://www.qbitai.com/2026/05/420761.html",
+      "sourceName": "量子位",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "国内科技媒体报道",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "行业影响和实际产品边界仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": ""
+    },
+    {
+      "title": "Jensen Huang says he’s found a ‘brand new’ $200B market for Nvidia",
+      "url": "https://techcrunch.com/2026/05/20/jensen-huang-says-hes-found-a-brand-new-200b-market-for-nvidia/",
+      "sourceName": "TechCrunch AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Anthropic says it’s about to have its first profitable quarter",
+      "url": "https://techcrunch.com/2026/05/20/anthropic-says-its-about-to-have-its-first-profitable-quarter/",
+      "sourceName": "TechCrunch AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "独家对谈｜谢文博：银发，孤独，一个中日观察者的十八年",
+      "url": "https://36kr.com/p/3816060007751430?f=rss",
+      "sourceName": "36氪 AI",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "重大财务/资本信息需交叉验证",
+      "sourceQuality": "非 P0/P1 原始来源",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "涉及金额、融资、并购、IPO、估值、收入或盈利预测，必须回查官方公告或 P1 原始报道"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能直接写成确定事实，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "重大金额、IPO、融资、估值或盈利信息缺少 P0/P1 原始来源，需交叉验证"
+    },
+    {
+      "title": "Announcing OpenAI-compatible API support for Amazon SageMaker AI endpoints",
+      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-openai-compatible-api-support-for-amazon-sagemaker-ai-endpoints/",
+      "sourceName": "AWS Machine Learning Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "8点1氪丨英伟达Q1净利润583亿美元；谷歌CEO：Gemini月活跃用户达9亿；寿司郎回应“盘子抽检10抽10脏”",
+      "url": "https://36kr.com/p/3818280989443202?f=rss",
+      "sourceName": "36氪 AI",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "重大财务/资本信息需交叉验证",
+      "sourceQuality": "非 P0/P1 原始来源",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "涉及金额、融资、并购、IPO、估值、收入或盈利预测，必须回查官方公告或 P1 原始报道"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能直接写成确定事实，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "重大金额、IPO、融资、估值或盈利信息缺少 P0/P1 原始来源，需交叉验证"
+    },
+    {
+      "title": "Grok Build现已登陆OpenCode平台",
+      "url": "https://x.com/opencode/status/2057248292904296772",
+      "sourceName": "AIHOT Virxact Selected",
+      "sourcePriority": "P2",
+      "sourceType": "curated_aggregator",
+      "originalSource": "X：opencode (@opencode)",
+      "originalUrl": "https://x.com/opencode/status/2057248292904296772",
+      "originalSourcePriority": "P4",
+      "factCredibility": "C",
+      "factStatus": "社区线索，只能继续观察",
+      "sourceQuality": "精选聚合源 / 社区或专家博客",
+      "uncertaintyNotes": {
+        "confirmed": [],
+        "needsVerification": [
+          "需要补充官方源或权威媒体交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能作为事实最终依据，不能进入 Top3"
+        ]
+      },
+      "canEnterTopObservation": false,
+      "downgradeReason": "originalSource 属于社区/社媒/个人来源，只能作为线索"
+    },
+    {
+      "title": "腾讯张军官宣操作系统层级 AI 助手\"马维斯\"正式上工，Windows、Mac、安卓端同步上线",
+      "url": "https://www.ithome.com/0/953/096.htm",
+      "sourceName": "AIHOT Virxact Selected",
+      "sourcePriority": "P2",
+      "sourceType": "curated_aggregator",
+      "originalSource": "IT之家（RSS）",
+      "originalUrl": "https://www.ithome.com/0/953/096.htm",
+      "originalSourcePriority": "P3",
+      "factCredibility": "C",
+      "factStatus": "国内媒体报道，重大结论需交叉验证",
+      "sourceQuality": "精选聚合源 / 国内媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "AIHOT 发现该线索，原始来源层级为 P3"
+        ],
+        "needsVerification": [
+          "涉及融资、参数、性能、首个或具体数字时必须交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能单靠 AIHOT 或单一国内媒体写成确定结论"
+        ]
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": "originalSource 属于国内媒体，重大结论需交叉验证"
+    },
+    {
+      "title": "网易520发布会：质量为先，狙击细分赛道",
+      "url": "https://36kr.com/p/3817849322964098?f=rss",
+      "sourceName": "36氪 AI",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "国内科技媒体报道，重大结论需交叉验证",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "涉及融资、参数、性能、首个、重大突破或具体数字，需交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能把单一国内媒体转述写成确定事实"
+        ]
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": "P3 来源涉及高风险表述或具体数字，需交叉验证后才可进入重点"
+    },
+    {
+      "title": "Clouted wants to take the guesswork out of making short videos go viral",
+      "url": "https://techcrunch.com/2026/05/20/clouted-wants-to-take-the-guesswork-out-of-making-short-videos-go-viral/",
+      "sourceName": "TechCrunch AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "xAI burned $6.4B last year — SpaceX’s IPO filing shows why the spending is far from over",
+      "url": "https://techcrunch.com/2026/05/20/xai-burned-6-4b-last-year-spacexs-ipo-filing-shows-why-the-spending-is-far-from-over/",
+      "sourceName": "TechCrunch AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Nvidia posts another record quarter, reveals $43B of holdings in startups",
+      "url": "https://techcrunch.com/2026/05/20/nvidia-posts-another-record-quarter-reveals-43-billion-of-holdings-in-startups/",
+      "sourceName": "TechCrunch AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Musk’s xAI is being sued over its data center generators — now it’s buying $2.8B more",
+      "url": "https://techcrunch.com/2026/05/20/musks-xai-is-being-sued-over-its-data-center-generators-now-its-buying-2-8b-more/",
+      "sourceName": "TechCrunch AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Anthropic will pay xAI $1.25B per month for compute",
+      "url": "https://techcrunch.com/2026/05/20/anthropic-will-pay-xai-1-25-billion-per-month-for-compute/",
+      "sourceName": "TechCrunch AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Investigating unauthorized access to GitHub-owned repositories",
+      "url": "https://github.blog/security/investigating-unauthorized-access-to-githubs-internal-repositories/",
+      "sourceName": "GitHub Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "‘Solve all diseases,’ you say?",
+      "url": "https://www.theverge.com/column/935021/google-io-gemini-for-science-alphafold-alphagenome-ai-health",
+      "sourceName": "The Verge AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "We’re announcing new community investments in Missouri.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/missouri-programs/",
+      "sourceName": "Google AI Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "OpenAI claims it solved an 80-year-old math problem — for real this time",
+      "url": "https://techcrunch.com/2026/05/20/openai-claims-it-solved-an-80-year-old-math-problem-for-real-this-time/",
+      "sourceName": "TechCrunch AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Mastering Agentic Techniques: AI Agent Customization",
+      "url": "https://developer.nvidia.com/blog/mastering-agentic-techniques-ai-agent-customization/",
+      "sourceName": "NVIDIA Developer Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "100 things we announced at I/O 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/",
+      "sourceName": "Google AI Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "涉及强结论、数字或开放范围时，仍需结合官方原文和第三方反馈判断行业影响"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Deepseek wants to take on Claude Code and OpenAI's Codex with \"Deepseek Code\"",
+      "url": "https://the-decoder.com/deepseek-wants-to-take-on-claude-code-and-openais-codex-with-deepseek-code/",
+      "sourceName": "The Decoder",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "LinkedIn's war on AI slop is not just a policy update—it is an admission that the platform lost control of its feed",
+      "url": "https://the-decoder.com/linkedins-war-on-ai-slop-is-not-just-a-policy-update-it-is-an-admission-that-the-platform-lost-control-of-its-feed/",
+      "sourceName": "The Decoder",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Multimodal evaluators: MLLM-as-a-judge for image-to-text tasks in Strands Evals",
+      "url": "https://aws.amazon.com/blogs/machine-learning/multimodal-evaluators-mllm-as-a-judge-for-image-to-text-tasks-in-strands-evals/",
+      "sourceName": "AWS Machine Learning Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Vibe coding is coming to your phone",
+      "url": "https://www.theverge.com/tech/934628/google-io-2026-android-ai-studio-widgets-shortcuts",
+      "sourceName": "The Verge AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Build real-time voice applications with Amazon SageMaker AI and vLLM",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-real-time-voice-applications-with-amazon-sagemaker-ai-and-vllm/",
+      "sourceName": "AWS Machine Learning Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "A new experiment brings better group meetings to Google Beam",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-beam-group-meetings/",
+      "sourceName": "Google AI Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "You can now remix other people’s YouTube Shorts with AI",
+      "url": "https://www.theverge.com/tech/934704/google-gemini-omni-youtub-shorts-remix-ai",
+      "sourceName": "The Verge AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Unlock seamless and cost-effective marketing campaigns with Lakebase",
+      "url": "https://www.databricks.com/blog/unlock-seamless-and-cost-effective-marketing-campaigns-lakebase",
+      "sourceName": "Databricks Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Add a Specialized Deep Research Skill to Agent Harnesses",
+      "url": "https://developer.nvidia.com/blog/add-a-specialized-deep-research-skill-to-agent-harnesses/",
+      "sourceName": "NVIDIA Developer Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Google Search’s AI evolution includes more ads",
+      "url": "https://www.theverge.com/tech/934585/google-ai-shopping-ads-search",
+      "sourceName": "The Verge AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Google tests the app market version of the SaaSpocalypse",
+      "url": "https://the-decoder.com/google-tests-the-app-version-of-the-saaspocalypse/",
+      "sourceName": "The Decoder",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Stability AI launches Stable Audio 3.0 with up to six-minute tracks and open weights",
+      "url": "https://the-decoder.com/stability-ai-launches-stable-audio-3-0-with-up-to-six-minute-tracks-and-open-weights/",
+      "sourceName": "The Decoder",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "It&#8217;s make or break time for AI labeling systems",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/934521/google-synthid-c2pa-content-credentials-ai-labelling-efforts",
+      "sourceName": "The Verge AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "智象未来超两千亿参数图像大模型HiDream-O1-Image-Pro发布，融资持续提速",
+      "url": "https://www.qbitai.com/2026/05/420753.html",
+      "sourceName": "量子位",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "C",
+      "factStatus": "国内科技媒体报道，重大结论需交叉验证",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "涉及融资、参数、性能、首个、重大突破或具体数字，需交叉验证"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能把单一国内媒体转述写成确定事实"
+        ]
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": "P3 来源涉及高风险表述或具体数字，需交叉验证后才可进入重点"
+    },
+    {
+      "title": "If Google can’t make AI agents useful, maybe no one can",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/934478/if-google-cant-make-ai-agents-useful-maybe-no-one-can",
+      "sourceName": "The Verge AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "太初元碁洪源：异构计算能力将成为未来AI算力基础设施的重要方向｜AIGC2026",
+      "url": "https://www.qbitai.com/2026/05/420743.html",
+      "sourceName": "量子位",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "国内科技媒体报道",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "行业影响和实际产品边界仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": ""
+    },
+    {
+      "title": "The biggest data center ever is becoming a huge problem in Utah",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/933687/utah-stratos-project-data-center-kevin-oleary",
+      "sourceName": "The Verge AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Governing AI agents at scale with Unity Catalog",
+      "url": "https://www.databricks.com/blog/governing-ai-agents-scale-unity-catalog",
+      "sourceName": "Databricks Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Google pairs its Genie world model with Street View to create explorable AI worlds based on real places",
+      "url": "https://the-decoder.com/google-pairs-its-genie-world-model-with-street-view-to-create-explorable-ai-worlds-based-on-real-places/",
+      "sourceName": "The Decoder",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "How telecom CFOs can make smarter network capex decisions with AI",
+      "url": "https://www.databricks.com/blog/how-telecom-cfos-can-make-smarter-network-capex-decisions-ai",
+      "sourceName": "Databricks Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Google's Gemini 3.5 Flash follows Anthropic and OpenAI in making newer AI models significantly pricier",
+      "url": "https://the-decoder.com/googles-gemini-3-5-flash-follows-anthropic-and-openai-in-making-newer-ai-models-significantly-pricier/",
+      "sourceName": "The Decoder",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "VC、品牌顾问、编剧，正在批量把自己做成AI",
+      "url": "https://www.qbitai.com/2026/05/420703.html",
+      "sourceName": "量子位",
+      "sourcePriority": "P3",
+      "sourceType": "domestic_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "国内科技媒体报道",
+      "sourceQuality": "国内科技媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自国内科技媒体，可作为国内动态候选"
+        ],
+        "needsVerification": [
+          "行业影响和实际产品边界仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": "conditional",
+      "downgradeReason": ""
+    },
+    {
+      "title": "How Databricks Genie improves retail personalization",
+      "url": "https://www.databricks.com/blog/how-databricks-genie-improves-retail-personalization",
+      "sourceName": "Databricks Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Databricks for Good and Virtue Foundation: Partnering to Connect Medical Volunteers to Critical Health Services in 72 Countries",
+      "url": "https://www.databricks.com/blog/databricks-good-and-virtue-foundation-partnering-connect-medical-volunteers-critical-health",
+      "sourceName": "Databricks Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "The next phase of OpenAI’s Education for Countries",
+      "url": "https://openai.com/index/the-next-phase-of-education-for-countries",
+      "sourceName": "OpenAI News",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "An OpenAI model has disproved a central conjecture in discrete geometry",
+      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
+      "sourceName": "OpenAI News",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "How Ramp engineers accelerate code review with Codex",
+      "url": "https://openai.com/index/ramp",
+      "sourceName": "OpenAI News",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "涉及强结论、数字或开放范围时，仍需结合官方原文和第三方反馈判断行业影响"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "NVIDIA-Verified Agent Skills Provide Capability Governance for AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-verified-agent-skills-provide-capability-governance-for-ai-agents/",
+      "sourceName": "NVIDIA Developer Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "NVIDIA and Google Cloud Empower the Next Wave of AI Builders",
+      "url": "https://blogs.nvidia.com/blog/google-cloud-developer-community-ai-builders/",
+      "sourceName": "NVIDIA Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Introducing OpenAI for Singapore",
+      "url": "https://openai.com/index/introducing-openai-for-singapore",
+      "sourceName": "OpenAI News",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Roundtables: Inside the Musk v. Altman Trial",
+      "url": "https://www.technologyreview.com/2026/05/19/1137454/roundtables-inside-the-musk-v-altman-trial/",
+      "sourceName": "MIT Technology Review AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Mastering Agentic Techniques: AI Agent Evaluation",
+      "url": "https://developer.nvidia.com/blog/mastering-agentic-techniques-ai-agent-evaluation/",
+      "sourceName": "NVIDIA Developer Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Google overhauls its AI subscriptions at I/O 2026 with three tiers starting at $10 a month",
+      "url": "https://the-decoder.com/google-overhauls-its-ai-subscriptions-at-i-o-2026-with-three-tiers-starting-at-10-a-month/",
+      "sourceName": "The Decoder",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Sorry for the outages: Bot spam is pushing our servers to the limit",
+      "url": "https://the-decoder.com/sorry-for-the-outages-bot-spam-is-pushing-our-servers-to-the-limit/",
+      "sourceName": "The Decoder",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "I/O 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection/",
+      "sourceName": "Google AI Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "How AI Mode is changing the way people search in the U.S.",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/",
+      "sourceName": "Google AI Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "New ways to create and get things done in Google Workspace",
+      "url": "https://blog.google/products-and-platforms/products/workspace/workspace-updates/",
+      "sourceName": "Google AI Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "I/O 2026: Welcome to the agentic Gemini era",
+      "url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/",
+      "sourceName": "Google AI Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Gemini 3.5: frontier intelligence with action",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+      "sourceName": "Google AI Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
+      "url": "https://venturebeat.com/technology/google-just-redesigned-the-search-box-for-the-first-time-in-25-years-heres-why-it-matters-more-than-you-think",
+      "sourceName": "VentureBeat AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Scalable voice agent design with Amazon Nova Sonic: multi-agent, tools, and session segmentation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/scalable-voice-agent-design-with-amazon-nova-sonic-multi-agent-tools-and-session-segmentation/",
+      "sourceName": "AWS Machine Learning Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Extending conversational memory in Kiro CLI using Amazon Bedrock AgentCore Memory",
+      "url": "https://aws.amazon.com/blogs/machine-learning/extending-conversational-memory-in-kiro-cli-using-amazon-bedrock-agentcore-memory/",
+      "sourceName": "AWS Machine Learning Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Accelerate ML feature pipelines with new capabilities in Amazon SageMaker Feature Store",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-ml-feature-pipelines-with-new-capabilities-in-amazon-sagemaker-feature-store/",
+      "sourceName": "AWS Machine Learning Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Advancing content provenance for a safer, more transparent AI ecosystem",
+      "url": "https://openai.com/index/advancing-content-provenance",
+      "sourceName": "OpenAI News",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "NVIDIA CEO Jensen Huang at Dell Technologies World: ‘Demand Is Going Parabolic, Utterly Parabolic’",
+      "url": "https://blogs.nvidia.com/blog/dell-technologies-agent-enterprise-ai/",
+      "sourceName": "NVIDIA Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "涉及强结论、数字或开放范围时，仍需结合官方原文和第三方反馈判断行业影响"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Vera Arrives: NVIDIA’s First CPU Built for Agents Lands at Top AI Labs",
+      "url": "https://blogs.nvidia.com/blog/vera-cpu-delivery/",
+      "sourceName": "NVIDIA Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Fast-tracking genetic leads to reverse cellular aging",
+      "url": "https://deepmind.google/blog/fast-tracking-genetic-leads-to-reverse-cellular-aging/",
+      "sourceName": "Google DeepMind Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Take your local GitHub sessions anywhere",
+      "url": "https://github.blog/news-insights/product-news/take-your-local-github-sessions-anywhere/",
+      "sourceName": "GitHub Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "May 19, 2026 Announcements Widening the conversation on frontier AI",
+      "url": "https://www.anthropic.com/news/widening-conversation-ai",
+      "sourceName": "Anthropic News",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "https://www.anthropic.com/news",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "May 19, 2026 Announcements KPMG integrates Claude across its core business and workforce of more than 276,000 in strategic alliance",
+      "url": "https://www.anthropic.com/news/anthropic-kpmg",
+      "sourceName": "Anthropic News",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "https://www.anthropic.com/news",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "OpenAI and Dell partner to bring Codex to hybrid and on-premise enterprise environments",
+      "url": "https://openai.com/index/dell-codex-enterprise-partnership",
+      "sourceName": "OpenAI News",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
+      "url": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
+      "sourceName": "VentureBeat AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "P1",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "AI-equipped drones study dolphins on the edge of extinction",
+      "url": "https://news.microsoft.com/apac/features/ai-drones-dolphins-maui63/",
+      "sourceName": "Microsoft AI Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "P0",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "NVIDIA, Ineffable Intelligence Team Up to Build the Future of Reinforcement Learning Infrastructure",
+      "url": "https://blogs.nvidia.com/blog/ineffable-intelligence-reinforcement-learning-infrastructure/",
+      "sourceName": "NVIDIA Blog",
+      "sourcePriority": "P0",
+      "sourceType": "official",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "P0",
+      "factCredibility": "A",
+      "factStatus": "官方确认；行业重要性仍需单独判断",
+      "sourceQuality": "官方一手来源",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自官方源或官方文档，事实发生概率较高"
+        ],
+        "needsVerification": [
+          "行业影响、用户反馈和实际可用性仍需继续观察"
+        ],
+        "shouldNotBeStatedAsFact": [
+          "不能因为来自官方源就自动写成重大突破"
+        ]
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Inside Anduril and Meta’s quest to make smart glasses for warfare",
+      "url": "https://www.technologyreview.com/2026/05/18/1137412/inside-anduril-and-metas-quest-to-make-smart-glasses-for-warfare/",
+      "sourceName": "MIT Technology Review AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "P1",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    },
+    {
+      "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+      "url": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
+      "sourceName": "VentureBeat AI",
+      "sourcePriority": "P1",
+      "sourceType": "authoritative_media",
+      "originalSource": "",
+      "originalUrl": "",
+      "originalSourcePriority": "P1",
+      "factCredibility": "B",
+      "factStatus": "权威媒体报道",
+      "sourceQuality": "权威媒体",
+      "uncertaintyNotes": {
+        "confirmed": [
+          "来自权威媒体报道，可作为高可信候选"
+        ],
+        "needsVerification": [
+          "涉及产品功能、参数、价格、发布时间或合作状态时，仍需以官方页面为准"
+        ],
+        "shouldNotBeStatedAsFact": []
+      },
+      "canEnterTopObservation": true,
+      "downgradeReason": ""
+    }
+  ]
+}

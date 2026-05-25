@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI趋势雷达</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">AI趋势雷达｜本地看板</p>
+        <h1>AI趋势雷达</h1>
+      </div>
+      <div class="report-meta">
+        <span id="currentReport">读取中...</span>
+        <span id="updatedAt">更新时间 --</span>
+        <button id="refreshBtn" type="button">刷新数据</button>
+      </div>
+      <p class="notice">页面展示最近一次 npm run once 生成的数据，不是实时联网抓取</p>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <nav class="nav">
+          <a class="active" href="#today">今日观察</a>
+          <a href="#history">历史报告</a>
+          <a href="#tags">标签筛选</a>
+          <a href="#planner">Planner 诊断</a>
+          <a href="#agent-loop">Agent 闭环</a>
+          <a href="#settings">设置</a>
+        </nav>
+
+        <section class="side-section" id="history">
+          <h2>最近报告</h2>
+          <div id="reportList" class="report-list"></div>
+        </section>
+      </aside>
+
+      <main class="content" id="today">
+        <section class="summary-card">
+          <p class="eyebrow">一句话总览</p>
+          <h2 id="summaryText">正在读取本地报告...</h2>
+        </section>
+
+        <section class="stats-grid">
+          <div class="stat-card"><span id="rawNewsCount">0</span><p>原始新闻数</p></div>
+          <div class="stat-card"><span id="selectedCount">0</span><p>入选观察数</p></div>
+          <div class="stat-card"><span id="top3Count">0</span><p>Top 3</p></div>
+          <div class="stat-card"><span id="watchlistCount">0</span><p>轻量观察</p></div>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <h2>Top 3 深度观察</h2>
+            <span>优先阅读</span>
+          </div>
+          <div id="topItems" class="top-list"></div>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <h2>Top 4-10 轻量观察</h2>
+            <span>快速扫一眼</span>
+          </div>
+          <div id="watchItems" class="watch-list"></div>
+        </section>
+      </main>
+
+      <aside class="diagnostics" id="planner">
+        <section class="diag-card agent-loop-card" id="agent-loop">
+          <div class="diag-card-head">
+            <div>
+              <h2>Agent 闭环</h2>
+              <p class="muted">本次运行链路状态</p>
+            </div>
+            <button id="viewAgentRun" type="button">查看详情</button>
+          </div>
+          <div id="agentRunTimeline" class="agent-timeline"></div>
+        </section>
+
+        <section class="diag-card">
+          <div class="diag-card-head">
+            <div>
+              <h2>Planner 诊断</h2>
+              <p class="muted">候选池覆盖情况</p>
+            </div>
+            <button id="viewAllSources" type="button">查看信源明细</button>
+          </div>
+          <div id="sourceCoverage" class="coverage-grid"></div>
+        </section>
+
+        <section class="diag-card">
+          <h2>主题覆盖</h2>
+          <div id="topicCoverage" class="topic-list"></div>
+        </section>
+
+        <section class="diag-card">
+          <h2>补查计划</h2>
+          <div id="backfillPlan" class="backfill-list"></div>
+        </section>
+
+        <section class="diag-card">
+          <div class="diag-card-head">
+            <div>
+              <h2>信源状态 / 补查执行</h2>
+              <p class="muted">本地 JSON 可见状态</p>
+            </div>
+            <button id="viewSourceRegistry" type="button">查看全部</button>
+          </div>
+          <div id="sourceStatusFilters" class="filter-row"></div>
+          <div id="sourceStatusGroups" class="source-status-list"></div>
+          <div id="backfillExecution" class="execution-list"></div>
+        </section>
+
+        <section class="diag-card" id="tags">
+          <h2>今日标签分布</h2>
+          <div id="tagDistribution" class="tag-cloud"></div>
+        </section>
+      </aside>
+    </div>
+
+    <dialog id="detailDialog" class="detail-dialog">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow" id="detailField">新闻详情</p>
+          <h2 id="detailTitle"></h2>
+        </div>
+        <button id="closeDialog" type="button">关闭</button>
+      </div>
+      <div id="detailBody" class="detail-body"></div>
+    </dialog>
+
+    <aside id="drillDrawer" class="drill-drawer" aria-hidden="true">
+      <div class="drill-head">
+        <div>
+          <p class="eyebrow">钻取明细</p>
+          <h2 id="drillTitle">筛选结果</h2>
+        </div>
+        <button id="closeDrill" type="button">关闭</button>
+      </div>
+      <div id="drillBody" class="drill-body"></div>
+    </aside>
+    <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

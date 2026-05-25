@@ -1,0 +1,589 @@
+{
+  "plannerVersion": "v2",
+  "generatedAt": "2026-05-19T15:57:41.688Z",
+  "sourceCoverage": {
+    "p0Official": 8,
+    "p0Social": 1,
+    "p1Authoritative": 19,
+    "p2Aihot": 9,
+    "p3Domestic": 14,
+    "p4Community": 9,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "no_stable_news_feed"
+      },
+      {
+        "sourceName": "Kimi API Help / Docs",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "no_stable_changelog_feed"
+      },
+      {
+        "sourceName": "Qwen Blog",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "dynamic_page_no_stable_article_feed"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "甲子光年",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "硅星人",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "status": "fetch_failed",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "status": "fetch_failed",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: socket hang up | https://www.geekpark.net/rss: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 3/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      },
+      {
+        "sourceName": "Qwen Code Releases",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "none"
+      }
+    ]
+  },
+  "rawSourceCoverage": {
+    "p0Official": 65,
+    "p0Social": 1,
+    "p1Authoritative": 29,
+    "p2Aihot": 9,
+    "p3Domestic": 15,
+    "p4Community": 9,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "no_stable_news_feed"
+      },
+      {
+        "sourceName": "Kimi API Help / Docs",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "no_stable_changelog_feed"
+      },
+      {
+        "sourceName": "Qwen Blog",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "dynamic_page_no_stable_article_feed"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "甲子光年",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "硅星人",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "status": "fetch_failed",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "status": "fetch_failed",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: socket hang up | https://www.geekpark.net/rss: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 3/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      },
+      {
+        "sourceName": "Qwen Code Releases",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "none"
+      }
+    ]
+  },
+  "candidateSourceCoverage": {
+    "p0Official": 8,
+    "p0Social": 1,
+    "p1Authoritative": 19,
+    "p2Aihot": 9,
+    "p3Domestic": 14,
+    "p4Community": 9,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "no_stable_news_feed"
+      },
+      {
+        "sourceName": "Kimi API Help / Docs",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "no_stable_changelog_feed"
+      },
+      {
+        "sourceName": "Qwen Blog",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "dynamic_page_no_stable_article_feed"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "甲子光年",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "硅星人",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "status": "fetch_failed",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "status": "fetch_failed",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: socket hang up | https://www.geekpark.net/rss: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 3/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      },
+      {
+        "sourceName": "Qwen Code Releases",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "none"
+      }
+    ]
+  },
+  "finalSourceCoverage": {
+    "p0Official": 8,
+    "p0Social": 1,
+    "p1Authoritative": 19,
+    "p2Aihot": 9,
+    "p3Domestic": 14,
+    "p4Community": 9,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "no_stable_news_feed"
+      },
+      {
+        "sourceName": "Kimi API Help / Docs",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "no_stable_changelog_feed"
+      },
+      {
+        "sourceName": "Qwen Blog",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "dynamic_page_no_stable_article_feed"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "甲子光年",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "硅星人",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "status": "fetch_failed",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "status": "fetch_failed",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: socket hang up | https://www.geekpark.net/rss: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 3/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      },
+      {
+        "sourceName": "Qwen Code Releases",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "none"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 25,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenAI co-founder Andrej Karpathy joins Anthropic’s pre-training team",
+        "OpenRouter工具调用模型现可自主进行网络搜索",
+        "Karpathy加入Anthropic团队",
+        "Claude托管代理新增两项安全功能",
+        "AI代理集成新方案：Membrane推出单一技能连接万种API"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 9,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenRouter工具调用模型现可自主进行网络搜索",
+        "Claude托管代理新增两项安全功能",
+        "DAA：智能体时代的核心指标",
+        "宣布Claude Managed Agents登陆Cloudflare",
+        "氪星晚报 ｜SpaceX即将成为马斯克旗下第二家上市公司；京东、洋河集团等在宿迁成立新动能股权投资基金，出资额10亿"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 8,
+      "status": "covered",
+      "relatedTitles": [
+        "美股大型科技股盘前多数下跌，英特尔跌超1%",
+        "国产GPU开始造世界！国内首个全栈具身智能仿真平台来了",
+        "影石：重新定义性价比",
+        "鲸跃动力获星海图数千万元种子轮投资，用「数据+模型+末端执行」打造开箱即用的Robo Labor丨涌现新项目",
+        "8点1氪丨贾跃亭又融资4.77亿元；巨力索具旗下十余家企业已注销；超越茅台，A股“新股王”诞生"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 16,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenAI co-founder Andrej Karpathy joins Anthropic’s pre-training team",
+        "前高管称微软 AI 布局失利，Copilot 付费使用率不足 3%",
+        "氪星晚报 ｜SpaceX即将成为马斯克旗下第二家上市公司；京东、洋河集团等在宿迁成立新动能股权投资基金，出资额10亿",
+        "裸辞九个月，降薪跳槽，一个80后营销人如何“上岸甲方”？｜百万年薪系列013",
+        "影石：重新定义性价比"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 19,
+      "status": "covered",
+      "relatedTitles": [
+        "An AI announcer mispronounced and skipped names during a graduation",
+        "America’s dangerous, messy deepfakes crackdown is here",
+        "Claude托管代理新增两项安全功能",
+        "氪星晚报 ｜SpaceX即将成为马斯克旗下第二家上市公司；京东、洋河集团等在宿迁成立新动能股权投资基金，出资额10亿",
+        "Gemini is in danger of going full Copilot"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 27,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenAI co-founder Andrej Karpathy joins Anthropic’s pre-training team",
+        "AI代理集成新方案：Membrane推出单一技能连接万种API",
+        "宣布Claude Managed Agents登陆Cloudflare",
+        "*ST阳光：公司股票自5月21日起撤销退市风险警示，股票简称变更为“阳光股份”",
+        "前高管称微软 AI 布局失利，Copilot 付费使用率不足 3%"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 5,
+      "status": "covered",
+      "relatedTitles": [
+        "裸辞九个月，降薪跳槽，一个80后营销人如何“上岸甲方”？｜百万年薪系列013",
+        "影石：重新定义性价比",
+        "8点1氪丨贾跃亭又融资4.77亿元；巨力索具旗下十余家企业已注销；超越茅台，A股“新股王”诞生",
+        "May 19, 2026 Announcements KPMG integrates Claude across its core business and workforce of more than 276,000 in strategic alliance",
+        "May 18, 2026 Announcements Anthropic acquires Stainless"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 4,
+      "status": "covered",
+      "relatedTitles": [
+        "影石：重新定义性价比",
+        "鲸跃动力获星海图数千万元种子轮投资，用「数据+模型+末端执行」打造开箱即用的Robo Labor丨涌现新项目",
+        "高瓴出手了一家AI体育科技公司，曾获李泽湘天使轮融资｜硬氪首发",
+        "8点1氪丨贾跃亭又融资4.77亿元；巨力索具旗下十余家企业已注销；超越茅台，A股“新股王”诞生"
+      ]
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 8,
+      "status": "covered",
+      "relatedTitles": [
+        "America’s dangerous, messy deepfakes crackdown is here",
+        "影石：重新定义性价比",
+        "鲸跃动力获星海图数千万元种子轮投资，用「数据+模型+末端执行」打造开箱即用的Robo Labor丨涌现新项目",
+        "高瓴出手了一家AI体育科技公司，曾获李泽湘天使轮融资｜硬氪首发",
+        "8点1氪丨贾跃亭又融资4.77亿元；巨力索具旗下十余家企业已注销；超越茅台，A股“新股王”诞生"
+      ]
+    }
+  },
+  "backfillPlan": [
+    {
+      "priority": "low",
+      "gapType": "freshness",
+      "reason": "抓取失败源较多，目前 5 个，可能导致候选池时效性不足。",
+      "suggestedTools": [
+        "searchAIHOTVirxact",
+        "searchManualHotspots"
+      ],
+      "suggestedQueries": [
+        "today AI official updates failed sources"
+      ],
+      "expectedSourcePriority": [
+        "P0",
+        "P1",
+        "P2"
+      ],
+      "action": "search_aihot",
+      "shouldBlockReport": false
+    }
+  ],
+  "filePath": "/Users/susu/Desktop/Codex- Ai热点监控/data/planner/2026-05-19-2030.json",
+  "backfillExecution": {
+    "executed": 0,
+    "addedCandidates": 0,
+    "unavailableTools": []
+  },
+  "unresolvedGaps": []
+}

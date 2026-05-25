@@ -1,0 +1,214 @@
+{
+  "generatedAt": "2026-05-17T14:59:03.266Z",
+  "sourceCoverage": {
+    "p0Official": 5,
+    "p0Social": 1,
+    "p1Authoritative": 15,
+    "p2Aihot": 10,
+    "p3Domestic": 11,
+    "p4Community": 13,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Anthropic Engineering",
+        "fetchMode": "manual",
+        "reason": "fetchMode not enabled in current fetcher"
+      },
+      {
+        "sourceName": "DeepSeek Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Qwen / 通义官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: socket hang up | https://www.geekpark.net/rss: attempt 2/3 failed: socket hang up | https://www.geekpark.net/rss: attempt 3/3 failed: socket hang up | https://www.geekpark.net/feed: attempt 1/3 failed: socket hang up | https://www.geekpark.net/feed: attempt 2/3 failed: socket hang up | https://www.geekpark.net/feed: attempt 3/3 failed: socket hang up"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 20,
+      "status": "covered",
+      "relatedTitles": [
+        "科氪 | 对话韶音高层：开放式耳机，凭什么成为下一场颠覆TWS的“品类革命”？",
+        "微软AI CEO预测18个月内AI自动化所有白领工作",
+        "研究揭示LLM智能体记忆重写机制损害可靠性",
+        "又诞生一位千亿女富豪",
+        "Grok Imagine图像生成功能正式发布"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 9,
+      "status": "covered",
+      "relatedTitles": [
+        "Garry Tan发布的GBrain直接捅破个人AI天花板",
+        "微软AI CEO预测18个月内AI自动化所有白领工作",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "研究揭示LLM智能体记忆重写机制损害可靠性",
+        "3个人带100个AI程序员，一个月烧掉130万美元！OpenAI：钱我出"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 3,
+      "status": "covered",
+      "relatedTitles": [
+        "科氪 | 对话韶音高层：开放式耳机，凭什么成为下一场颠覆TWS的“品类革命”？",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "史上最大IPO来袭，SpaceX加速驶入纳斯达克"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 13,
+      "status": "covered",
+      "relatedTitles": [
+        "科氪 | 对话韶音高层：开放式耳机，凭什么成为下一场颠覆TWS的“品类革命”？",
+        "长鑫科技：预计上半年营收1100-1200亿元",
+        "又诞生一位千亿女富豪",
+        "3个人带100个AI程序员，一个月烧掉130万美元！OpenAI：钱我出",
+        "28亿，肯德基也要被卖了？"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 14,
+      "status": "covered",
+      "relatedTitles": [
+        "Chatbots at the drive-thru are just the beginning",
+        "科氪 | 对话韶音高层：开放式耳机，凭什么成为下一场颠覆TWS的“品类革命”？",
+        "3个人带100个AI程序员，一个月烧掉130万美元！OpenAI：钱我出",
+        "28亿，肯德基也要被卖了？",
+        "Zerostack--一款采用纯Rust语言编写、受Unix启发的编程代理"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 25,
+      "status": "covered",
+      "relatedTitles": [
+        "世界大学生超级计算机竞赛首设“英才对接”环节，搭建“赛场—职场”人才供需桥梁",
+        "Garry Tan发布的GBrain直接捅破个人AI天花板",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "3个人带100个AI程序员，一个月烧掉130万美元！OpenAI：钱我出",
+        "手机端ChatGPT应用集成Codex构建功能"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 4,
+      "status": "covered",
+      "relatedTitles": [
+        "科氪 | 对话韶音高层：开放式耳机，凭什么成为下一场颠覆TWS的“品类革命”？",
+        "星巴克宣布在美关闭多个地区办公室",
+        "又诞生一位千亿女富豪",
+        "3个人带100个AI程序员，一个月烧掉130万美元！OpenAI：钱我出"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 1,
+      "status": "weak",
+      "relatedTitles": [
+        "科氪 | 对话韶音高层：开放式耳机，凭什么成为下一场颠覆TWS的“品类革命”？"
+      ]
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 8,
+      "status": "covered",
+      "relatedTitles": [
+        "Chatbots at the drive-thru are just the beginning",
+        "科氪 | 对话韶音高层：开放式耳机，凭什么成为下一场颠覆TWS的“品类革命”？",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "Grok Imagine图像生成功能正式发布",
+        "SFT别急着接RL！你的多模态大模型可能一直在“带伤训练”"
+      ]
+    }
+  },
+  "backfillPlan": [
+    {
+      "gapType": "topic:AI硬件",
+      "reason": "AI 硬件 / 端侧 AI 覆盖为 weak，候选数 1，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI hardware edge AI latest",
+        "AI glasses AI PC on-device",
+        "端侧AI AI硬件"
+      ],
+      "expectedSources": [
+        "Meta AI",
+        "NVIDIA",
+        "The Verge",
+        "TechCrunch"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    }
+  ]
+}

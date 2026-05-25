@@ -1,0 +1,192 @@
+{
+  "generatedAt": "2026-05-12T05:20:21.350Z",
+  "sourceCoverage": {
+    "p0Official": 6,
+    "p0Social": 0,
+    "p1Authoritative": 16,
+    "p2Aihot": 10,
+    "p3Domestic": 14,
+    "p4Community": 10,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Anthropic Engineering",
+        "fetchMode": "manual",
+        "reason": "fetchMode not enabled in current fetcher"
+      },
+      {
+        "sourceName": "DeepSeek Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Qwen / 通义官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 17,
+      "status": "covered",
+      "relatedTitles": [
+        "Walulu：用六个月撕开一条新赛道",
+        "npm 生态遭大范围投毒：TanStack、Mistral AI、UiPath 等受波及，可窃取云密钥与 GitHub 令牌",
+        "答案之外：信息呈现方式正成为AI智能层的一部分",
+        "Thinking Machines发布原生多模态\"交互模型\"，实现实时人机协作",
+        "OPPO 就母亲节文案发布问责通告；OpenAI 投资 40 亿美元成立新公司加速企业级 AI 落地；Claude 勒索行为源于网络邪恶信息"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 13,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenClaw低调更新重磅版本，龙虾长手长脚了",
+        "Thinking Machines发布原生多模态\"交互模型\"，实现实时人机协作",
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "OPPO 就母亲节文案发布问责通告；OpenAI 投资 40 亿美元成立新公司加速企业级 AI 落地；Claude 勒索行为源于网络邪恶信息",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 9,
+      "status": "covered",
+      "relatedTitles": [
+        "Walulu：用六个月撕开一条新赛道",
+        "OPPO 就母亲节文案发布问责通告；OpenAI 投资 40 亿美元成立新公司加速企业级 AI 落地；Claude 勒索行为源于网络邪恶信息",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元",
+        "量子计算走出“科幻片”，「波色量子」在肿瘤、脑机等领域交出百余个落地案例",
+        "在AWS上进行基础模型训练与推理的核心构建模块"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 19,
+      "status": "covered",
+      "relatedTitles": [
+        "兴业银行等成立兴盛兴质并购股权投资基金，出资额3.33亿",
+        "Thinking Machines wants to build an AI that actually listens while it talks",
+        "Walulu：用六个月撕开一条新赛道",
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "OPPO 就母亲节文案发布问责通告；OpenAI 投资 40 亿美元成立新公司加速企业级 AI 落地；Claude 勒索行为源于网络邪恶信息"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 16,
+      "status": "covered",
+      "relatedTitles": [
+        "Walulu：用六个月撕开一条新赛道",
+        "npm 生态遭大范围投毒：TanStack、Mistral AI、UiPath 等受波及，可窃取云密钥与 GitHub 令牌",
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "OPPO 就母亲节文案发布问责通告；OpenAI 投资 40 亿美元成立新公司加速企业级 AI 落地；Claude 勒索行为源于网络邪恶信息",
+        "谷歌表示，犯罪黑客利用人工智能发现了一个重大的软件漏洞"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 24,
+      "status": "covered",
+      "relatedTitles": [
+        "Thinking Machines wants to build an AI that actually listens while it talks",
+        "OpenClaw低调更新重磅版本，龙虾长手长脚了",
+        "npm 生态遭大范围投毒：TanStack、Mistral AI、UiPath 等受波及，可窃取云密钥与 GitHub 令牌",
+        "Cursor集成Microsoft Teams提升办公效率",
+        "谷歌表示，犯罪黑客利用人工智能发现了一个重大的软件漏洞"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 8,
+      "status": "covered",
+      "relatedTitles": [
+        "Walulu：用六个月撕开一条新赛道",
+        "Thinking Machines发布原生多模态\"交互模型\"，实现实时人机协作",
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "OPPO 就母亲节文案发布问责通告；OpenAI 投资 40 亿美元成立新公司加速企业级 AI 落地；Claude 勒索行为源于网络邪恶信息",
+        "Cursor集成Microsoft Teams提升办公效率"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 3,
+      "status": "covered",
+      "relatedTitles": [
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元",
+        "Joanna Stern is not a robot, but she lived with them"
+      ]
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 11,
+      "status": "covered",
+      "relatedTitles": [
+        "Walulu：用六个月撕开一条新赛道",
+        "答案之外：信息呈现方式正成为AI智能层的一部分",
+        "Thinking Machines发布原生多模态\"交互模型\"，实现实时人机协作",
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "OPPO 就母亲节文案发布问责通告；OpenAI 投资 40 亿美元成立新公司加速企业级 AI 落地；Claude 勒索行为源于网络邪恶信息"
+      ]
+    }
+  },
+  "backfillPlan": []
+}

@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+reports/*.tmp
+.DS_Store
+*.log
+.vercel/
+index.py

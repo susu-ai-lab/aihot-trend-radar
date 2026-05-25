@@ -1,0 +1,446 @@
+{
+  "generatedAt": "2026-05-14T06:41:40.951Z",
+  "sourceCoverage": {
+    "p0Official": 0,
+    "p0Social": 0,
+    "p1Authoritative": 0,
+    "p2Aihot": 0,
+    "p3Domestic": 0,
+    "p4Community": 0,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Anthropic Engineering",
+        "fetchMode": "manual",
+        "reason": "fetchMode not enabled in current fetcher"
+      },
+      {
+        "sourceName": "DeepSeek Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Qwen / 通义官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "GitHub Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://github.blog/feed/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://github.blog/feed/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://github.blog/feed/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "Google DeepMind Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://deepmind.google/blog/rss.xml: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://deepmind.google/blog/rss.xml: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://deepmind.google/blog/rss.xml: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://blog.google/technology/google-deepmind/rss/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://blog.google/technology/google-deepmind/rss/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://blog.google/technology/google-deepmind/rss/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "Meta AI Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://ai.meta.com/blog/rss/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://ai.meta.com/blog/rss/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://ai.meta.com/blog/rss/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://about.fb.com/news/feed/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://about.fb.com/news/feed/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://about.fb.com/news/feed/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "Microsoft AI Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://blogs.microsoft.com/ai/feed/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://blogs.microsoft.com/ai/feed/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://blogs.microsoft.com/ai/feed/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "NVIDIA Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://blogs.nvidia.com/feed/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://blogs.nvidia.com/feed/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://blogs.nvidia.com/feed/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "TechCrunch AI",
+        "fetchMode": "rss",
+        "failureReason": "https://techcrunch.com/category/artificial-intelligence/feed/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://techcrunch.com/category/artificial-intelligence/feed/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://techcrunch.com/category/artificial-intelligence/feed/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://techcrunch.com/tag/ai/feed/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://techcrunch.com/tag/ai/feed/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://techcrunch.com/tag/ai/feed/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "The Verge AI",
+        "fetchMode": "rss",
+        "failureReason": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.theverge.com/rss/ai-artificial-intelligence/index.xml: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.theverge.com/rss/ai-artificial-intelligence/index.xml: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.theverge.com/rss/index.xml: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.theverge.com/rss/index.xml: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.theverge.com/rss/index.xml: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "MIT Technology Review AI",
+        "fetchMode": "rss",
+        "failureReason": "https://www.technologyreview.com/topic/artificial-intelligence/feed/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.technologyreview.com/topic/artificial-intelligence/feed/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.technologyreview.com/topic/artificial-intelligence/feed/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.technologyreview.com/feed/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.technologyreview.com/feed/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.technologyreview.com/feed/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "VentureBeat AI",
+        "fetchMode": "rss",
+        "failureReason": "https://venturebeat.com/category/ai/feed/: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://venturebeat.com/category/ai/feed/: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://venturebeat.com/category/ai/feed/: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "36氪 AI",
+        "fetchMode": "rss",
+        "failureReason": "https://36kr.com/feed: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://36kr.com/feed: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://36kr.com/feed: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://36kr.com/feed-article: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://36kr.com/feed-article: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://36kr.com/feed-article: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "量子位",
+        "fetchMode": "rss",
+        "failureReason": "https://www.qbitai.com/feed: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.qbitai.com/feed: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.qbitai.com/feed: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://qbitai.com/feed: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://qbitai.com/feed: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://qbitai.com/feed: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.geekpark.net/rss: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.geekpark.net/rss: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.geekpark.net/feed: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.geekpark.net/feed: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://www.geekpark.net/feed: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "36氪快讯",
+        "fetchMode": "rss",
+        "failureReason": "https://36kr.com/feed-newsflash: attempt 1/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://36kr.com/feed-newsflash: attempt 2/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n | https://36kr.com/feed-newsflash: attempt 3/3 failed: write EPROTO 80B0E20302000000:error:0A000152:SSL routines:final_renegotiate:unsafe legacy renegotiation disabled:../deps/openssl/openssl/ssl/statem/extensions.c:894:\n"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: fetch failed (ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED); sitemap fallback failed: https://openai.com/sitemap.xml: fetch failed (ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED) | https://openai.com/news-sitemap.xml: fetch failed (ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED)",
+        "fallbackStatus": "sitemap_failed:https://openai.com/sitemap.xml: fetch failed (ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED) | https://openai.com/news-sitemap.xml: fetch failed (ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED)"
+      },
+      {
+        "sourceName": "Anthropic News",
+        "fetchMode": "webpage",
+        "failureReason": "fetch failed (ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED)",
+        "fallbackStatus": "none"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: fetch failed (ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED)"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    }
+  },
+  "backfillPlan": [
+    {
+      "gapType": "source:P0",
+      "reason": "P0 官方源候选偏少，目前 0 条，可能导致日报缺少一手信号。",
+      "suggestedTools": [
+        "searchOfficialDocs",
+        "searchAihotVirxact"
+      ],
+      "queries": [
+        "OpenAI Anthropic xAI DeepMind GitHub Hugging Face official AI news"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Anthropic",
+        "xAI",
+        "Google DeepMind",
+        "GitHub",
+        "Hugging Face"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "保持现有候选池，不编造官方动态；相关主题降级为继续观察。"
+    },
+    {
+      "gapType": "source:P1",
+      "reason": "P1 权威媒体候选偏少，目前 0 条，行业判断可能缺少交叉验证。",
+      "suggestedTools": [
+        "searchReuters",
+        "searchAuthorityMedia"
+      ],
+      "queries": [
+        "Reuters AI latest",
+        "TechCrunch AI latest",
+        "The Verge AI latest",
+        "MIT Technology Review AI"
+      ],
+      "expectedSources": [
+        "Reuters",
+        "TechCrunch",
+        "The Verge",
+        "MIT Technology Review",
+        "VentureBeat"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "对缺少权威交叉验证的内容标注待确认，避免进入今日重点。"
+    },
+    {
+      "gapType": "topic:大模型",
+      "reason": "大模型 / 模型公司格局 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchOfficialDocs",
+        "searchAihotVirxact"
+      ],
+      "queries": [
+        "OpenAI model update",
+        "Anthropic Claude news",
+        "DeepSeek Qwen Kimi 大模型 最新"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Anthropic",
+        "DeepSeek",
+        "Qwen",
+        "Kimi"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:Agent",
+      "reason": "Agent / 工作流自动化 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI Agent workflow latest",
+        "enterprise agent automation",
+        "Agent 工具调用 工作流"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Anthropic",
+        "GitHub",
+        "TechCrunch"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:算力",
+      "reason": "算力 / 芯片 / 数据中心 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchReuters",
+        "searchAuthorityMedia"
+      ],
+      "queries": [
+        "AI data center power Reuters",
+        "NVIDIA AI chip data center",
+        "AI 算力 数据中心 电力"
+      ],
+      "expectedSources": [
+        "NVIDIA",
+        "Reuters",
+        "The Verge",
+        "MIT Technology Review"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:商业化融资",
+      "reason": "商业化 / 融资 / 企业采购 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchReuters",
+        "searchAuthorityMedia"
+      ],
+      "queries": [
+        "AI commercialization pricing enterprise",
+        "AI funding acquisition Reuters",
+        "AI 企业采购 订阅 付费"
+      ],
+      "expectedSources": [
+        "Reuters",
+        "Bloomberg",
+        "TechCrunch",
+        "The Information"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:政策安全",
+      "reason": "政策 / 安全 / 监管 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI safety regulation policy",
+        "AI copyright privacy regulation",
+        "AI 安全 监管 政策"
+      ],
+      "expectedSources": [
+        "Reuters",
+        "MIT Technology Review",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI编程",
+      "reason": "AI 编程 / 开发者生态 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchOfficialDocs",
+        "searchAihotVirxact"
+      ],
+      "queries": [
+        "AI coding developer tools GitHub",
+        "Claude Code GitHub Copilot latest",
+        "AI 编程 开发者工具"
+      ],
+      "expectedSources": [
+        "GitHub",
+        "Hugging Face",
+        "Anthropic",
+        "The Verge"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI办公",
+      "reason": "AI 办公 / 企业服务 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI office enterprise SaaS latest",
+        "Microsoft 365 AI enterprise",
+        "AI 办公 企业服务"
+      ],
+      "expectedSources": [
+        "Microsoft",
+        "Google",
+        "TechCrunch",
+        "VentureBeat"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI硬件",
+      "reason": "AI 硬件 / 端侧 AI 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI hardware edge AI latest",
+        "AI glasses AI PC on-device",
+        "端侧AI AI硬件"
+      ],
+      "expectedSources": [
+        "Meta AI",
+        "NVIDIA",
+        "The Verge",
+        "TechCrunch"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:多模态",
+      "reason": "多模态 / 语音 / 视频 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "multimodal AI voice video latest",
+        "Runway Suno AI video audio",
+        "多模态 语音 视频 AI"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Runway",
+        "Suno",
+        "Google DeepMind"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    }
+  ]
+}

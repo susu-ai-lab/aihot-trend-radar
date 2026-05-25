@@ -1,0 +1,197 @@
+{
+  "generatedAt": "2026-05-12T08:25:59.569Z",
+  "sourceCoverage": {
+    "p0Official": 6,
+    "p0Social": 0,
+    "p1Authoritative": 16,
+    "p2Aihot": 10,
+    "p3Domestic": 13,
+    "p4Community": 10,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Anthropic Engineering",
+        "fetchMode": "manual",
+        "reason": "fetchMode not enabled in current fetcher"
+      },
+      {
+        "sourceName": "DeepSeek Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Qwen / 通义官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/rss: attempt 2/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/rss: attempt 3/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/feed: attempt 1/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/feed: attempt 2/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/feed: attempt 3/3 failed: getaddrinfo ENOTFOUND www.geekpark.net"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 15,
+      "status": "covered",
+      "relatedTitles": [
+        "Walulu：用六个月撕开一条新赛道",
+        "npm 生态遭大范围投毒：TanStack、Mistral AI、UiPath 等受波及，可窃取云密钥与 GitHub 令牌",
+        "答案之外：信息呈现方式正成为AI智能层的一部分",
+        "Thinking Machines发布原生多模态\"交互模型\"，实现实时人机协作",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 10,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenClaw低调更新重磅版本，龙虾长手长脚了",
+        "Thinking Machines发布原生多模态\"交互模型\"，实现实时人机协作",
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元",
+        "OpenAI just released its answer to Claude Mythos"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 6,
+      "status": "covered",
+      "relatedTitles": [
+        "Walulu：用六个月撕开一条新赛道",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元",
+        "量子计算走出“科幻片”，「波色量子」在肿瘤、脑机等领域交出百余个落地案例",
+        "在AWS上进行基础模型训练与推理的核心构建模块",
+        "Joanna Stern is not a robot, but she lived with them"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 15,
+      "status": "covered",
+      "relatedTitles": [
+        "估值200亿美元！可灵AI被曝剥离快手单独融资",
+        "Thinking Machines wants to build an AI that actually listens while it talks",
+        "Walulu：用六个月撕开一条新赛道",
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 14,
+      "status": "covered",
+      "relatedTitles": [
+        "Walulu：用六个月撕开一条新赛道",
+        "npm 生态遭大范围投毒：TanStack、Mistral AI、UiPath 等受波及，可窃取云密钥与 GitHub 令牌",
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "谷歌表示，犯罪黑客利用人工智能发现了一个重大的软件漏洞",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 24,
+      "status": "covered",
+      "relatedTitles": [
+        "AI第一金主黄仁勋：日均花掉20亿",
+        "龙虾退烧后，荣耀给它造了一个宇宙",
+        "Markdown要凉…卡帕西也站HTML了",
+        "估值200亿美元！可灵AI被曝剥离快手单独融资",
+        "Thinking Machines wants to build an AI that actually listens while it talks"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 6,
+      "status": "covered",
+      "relatedTitles": [
+        "Walulu：用六个月撕开一条新赛道",
+        "Thinking Machines发布原生多模态\"交互模型\"，实现实时人机协作",
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "Cursor集成Microsoft Teams提升办公效率",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 3,
+      "status": "covered",
+      "relatedTitles": [
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元",
+        "Joanna Stern is not a robot, but she lived with them"
+      ]
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 10,
+      "status": "covered",
+      "relatedTitles": [
+        "Walulu：用六个月撕开一条新赛道",
+        "答案之外：信息呈现方式正成为AI智能层的一部分",
+        "Thinking Machines发布原生多模态\"交互模型\"，实现实时人机协作",
+        "36氪首发｜新加坡博士团队创业获种子轮融资，首款产品做“会飞的家庭管家”",
+        "8点1氪丨美国总统特朗普：非常期待中国之行 ；OPPO发布母亲节文案事件问责通告；快手计划分拆可灵AI，融资20亿美元"
+      ]
+    }
+  },
+  "backfillPlan": []
+}

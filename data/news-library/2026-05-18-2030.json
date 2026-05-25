@@ -1,0 +1,383 @@
+{
+  "date": "2026-05-18",
+  "generatedAt": "2026-05-18T15:04:57.844Z",
+  "batch": "2030",
+  "reportPath": "/Users/susu/Desktop/Codex- Ai热点监控/reports/daily/2026-05-18-晚报.md",
+  "rawNewsCount": 47,
+  "items": [
+    {
+      "id": "2026-05-18-2030-01-9fx22s",
+      "date": "2026-05-18",
+      "batch": "2030",
+      "title": "Elon Musk 诉 OpenAI 案进入终局：信任问题成为核心争议",
+      "url": "https://techcrunch.com/2026/05/17/why-trust-is-a-big-question-at-the-elon-musk-openai-trial/",
+      "sourceName": "TechCrunch AI",
+      "originalSource": "",
+      "sourcePriority": "P1",
+      "field": "政策安全",
+      "factStatus": "权威媒体报道；如涉及产品功能、参数、价格或开放范围，仍需以官方页面为准；不确定性：confirmed: TechCrunch 报道了审判最后阶段的核心争议点；confirmed: 案件涉及 OpenAI 的营利性转换和 Sam Altman 的可信任度；needsVerification: 审判的具体判决结果尚未公布；needsVerification: 对 OpenAI 未来结构和运营的具体影响仍有待观察；shouldNotBeStatedAsFact: 不能断言 OpenAI 将败诉或被迫改变营利结构",
+      "importanceLevel": "今日头条级",
+      "summary": "Elon Musk 诉 OpenAI 案进入终局，核心争议是 Sam Altman 的信任度和 OpenAI 的营利性转型，结果将深刻影响 AI 行业治理。",
+      "industryJudgement": "可能迫使 OpenAI 修改非营利母公司的控制机制，或影响其融资和商业化路径，为行业树立治理先例。如果 Musk 胜诉，可能阻碍 OpenAI 的营利化进程，加剧行业对 AI 安全与商业化的辩论。",
+      "learningValue": "这条新闻帮我理解：AI 安全不是附加题，它会影响产品能否进入企业、教育、医疗和公共服务等真实场景。",
+      "ordinaryPeopleAngle": "短期对普通用户无直接影响，但将决定 OpenAI 未来的产品战略、定价和数据政策，长远影响 ChatGPT 等工具的可用性和发展路径。",
+      "actionSuggestion": {
+        "learning": "学习 AI 安全、隐私保护、加密、版权和监管边界。",
+        "observe": "观察监管口径、隐私和数据安全要求、企业合规案例，以及产品是否调整默认功能。",
+        "try": "暂无，不必强行动手；这类新闻更适合先学习概念和观察后续信号。",
+        "noAnxiety": "这条新闻短期离普通人较远，不需要马上行动，先当作行业温度计。"
+      },
+      "contentAngles": [
+        "OpenAI 为何从非营利走向营利？背后的商业逻辑和矛盾",
+        "AI 公司的信任危机：当安全使命与增长冲突，用户该信谁？"
+      ],
+      "tags": [
+        "OpenAI 诉讼",
+        "AI 治理",
+        "营利性转型",
+        "行业格局",
+        "OpenAI",
+        "Elon Musk",
+        "诉讼",
+        "Sam Altman"
+      ],
+      "selectedLevel": "top3"
+    },
+    {
+      "id": "2026-05-18-2030-02-qborm1",
+      "date": "2026-05-18",
+      "batch": "2030",
+      "title": "OpenAI 联合创始人 Greg Brockman 接管产品战略，或将整合 ChatGPT 与 Codex",
+      "url": "https://techcrunch.com/2026/05/16/openai-co-founder-greg-brockman-reportedly-takes-charge-of-product-strategy/",
+      "sourceName": "TechCrunch AI",
+      "originalSource": "",
+      "sourcePriority": "P1",
+      "field": "大模型",
+      "factStatus": "权威媒体报道；如涉及产品功能、参数、价格或开放范围，仍需以官方页面为准；不确定性：confirmed: TechCrunch 报道 Greg Brockman 接管产品战略；confirmed: 据称计划整合 ChatGPT 和 Codex 产品；needsVerification: 整合的具体时间表和功能细节尚未官方公布；needsVerification: 人员变动后的组织架构需进一步确认；shouldNotBeStatedAsFact: 不能断言整合后产品必然成功或立即改变市场格局",
+      "importanceLevel": "今日头条级",
+      "summary": "Greg Brockman 接管 OpenAI 产品战略，ChatGPT 可能合并 Codex 编程能力，预示未来 AI 助手将走向更统一的超级应用。",
+      "industryJudgement": "若成功整合，ChatGPT 将内置编程、执行代码等能力，成为更强大的生产力工具，可能压缩单纯编程助手的市场，同时吸引更多开发者进入 OpenAI 生态。此外，Brockman 回归也可能强化公司对长期技术方向的把控。",
+      "learningValue": "这条新闻帮我理解：大模型落地不只看参数，还要看部署方式、API、成本、权限边界和生态接入。",
+      "ordinaryPeopleAngle": "1～3 个月内可能影响 ChatGPT 的功能更新，用户或将看到编程能力直接嵌入聊天界面，降低技术门槛，普通职场人也能用自然语言完成简单编程任务。",
+      "actionSuggestion": {
+        "learning": "学习模型部署方式、API 调用、成本结构、权限边界和生态接入方式。",
+        "observe": "观察 API 是否开放、价格是否清晰、权限边界是否明确、是否有生态合作和真实应用案例。",
+        "try": "暂无，不必强行动手；这类新闻更适合先学习概念和观察后续信号。",
+        "noAnxiety": "信息仍有不确定性，不需要根据单条消息做决定，等官方确认或第三方评测。"
+      },
+      "contentAngles": [
+        "ChatGPT 整合编程能力后，普通人能做哪些之前做不到的事？",
+        "Brockman 回归是否意味着 OpenAI 将更注重工程落地而非纯研究？"
+      ],
+      "tags": [
+        "OpenAI",
+        "产品战略",
+        "ChatGPT",
+        "Codex",
+        "整合",
+        "product integration",
+        "Greg Brockman",
+        "super app"
+      ],
+      "selectedLevel": "top3"
+    },
+    {
+      "id": "2026-05-18-2030-03-y0tp87",
+      "date": "2026-05-18",
+      "batch": "2030",
+      "title": "百度一季度 AI 业务收入首次过半，达 136 亿元",
+      "url": "https://36kr.com/p/3814695536336387",
+      "sourceName": "36氪 AI",
+      "originalSource": "",
+      "sourcePriority": "P3",
+      "field": "商业化",
+      "factStatus": "国内科技媒体报道；具体数据和商业化进展需继续交叉验证；不确定性：confirmed: 百度发布 2026 年 Q1 财报，一般性业务收入 260 亿元，其中 AI 业务收入 136 亿元，占比 52%；confirmed: GPU 云收入同比增长 184%；needsVerification: AI 业务收入的具体构成（如智能云、大模型 API 等细分）需看财报详细数据；shouldNotBeStatedAsFact: 不能因收入过半就断言百度已经全面领先或完成转型，需持续观察各业务线健康状况",
+      "importanceLevel": "今日头条级",
+      "summary": "百度 AI 业务收入首次过半，标志其从搜索公司转型为 AI 优先企业，影响所有百度用户的产品体验和 AI 服务获取方式。",
+      "industryJudgement": "强化了 AI 对传统业务的改造能力，推动百度搜索全面 AI 化，并可能加速国内 AI 云市场的价格战与应用渗透。同时，对投资者而言是重要信号，可能引发二级市场对 AI 商业化前景重新评估。",
+      "learningValue": "这条新闻帮我理解：AI 商业化正在从简单订阅，走向 API、企业采购和能交付结果的高价值任务。",
+      "ordinaryPeopleAngle": "百度 AI 收入过半意味着你平时用的百度搜索、百度网盘、百度地图等产品将更快接入 AI 功能，如 AI 生成答案、智能修图等，且可能催生更多免费或低价的 AI 工具。",
+      "actionSuggestion": {
+        "learning": "学习 AI 产品定价、API 计费、企业采购和任务交付模式。",
+        "observe": "关注百度是否会在 AI 收入增长后调整订阅或付费策略，以及是否推出消费者端的爆款 AI 应用。",
+        "try": "现在打开百度 App 或搜索，留意搜索结果中 AI 生成的内容占比，以及网盘、地图里的 AI 新功能。。建议用非敏感材料小范围测试，并先查看官方页面是否对你的账号开放。",
+        "noAnxiety": "信息仍有不确定性，不需要根据单条消息做决定，等官方确认或第三方评测。"
+      },
+      "contentAngles": [
+        "百度的 AI 都赚了什么钱？对普通消费者意味着什么？",
+        "当搜索、网盘都 AI 化，我们的数据隐私还安全吗？"
+      ],
+      "tags": [
+        "百度",
+        "AI 收入",
+        "商业化",
+        "搜索",
+        "GPU 云",
+        "财报",
+        "AI 搜索",
+        "商业化、普通人用 AI、AI 行业趋势"
+      ],
+      "selectedLevel": "top3"
+    },
+    {
+      "id": "2026-05-18-2030-04-hki4ey",
+      "date": "2026-05-18",
+      "batch": "2030",
+      "title": "番茄小说正推动 AI 动漫上院线，开放头部 IP 改编权限",
+      "url": "https://36kr.com/p/3810598875307780",
+      "sourceName": "36氪 AI",
+      "originalSource": "",
+      "sourcePriority": "P3",
+      "field": "内容创作",
+      "factStatus": "国内科技媒体报道；具体数据和商业化进展需继续交叉验证；不确定性：confirmed: 36氪独家报道番茄小说推动 AI 动漫上院线，并开放 IP 改编；confirmed: 报道提及字节跳动内部对番茄 IP 影响力的目标；needsVerification: 具体上院线的时间节点、合作伙伴和成片质量未知；needsVerification: AI 动漫的成本和效率数据未公开；shouldNotBeStatedAsFact: 不能断言 AI 动漫一定会成功上院线或获得票房成功",
+      "importanceLevel": "今日重点",
+      "summary": "番茄小说尝试用 AI 将网文 IP 改编成院线动漫，若成功将极大降低影视制作门槛，可能可能带来变化传统动画行业。",
+      "industryJudgement": "可能引发影视行业的生产力革命，冲击传统动画公司和制作流程；同时 IP 改编效率提升，可能催生更多中低成本动画电影，与现有长视频平台展开竞争。",
+      "learningValue": "这条新闻帮我理解：AI 正在重构搜索入口和内容分发逻辑，平台竞争会从“谁有内容”变成“谁能更好理解和组织需求”。",
+      "ordinaryPeopleAngle": "1～3 个月内可能看到 AI 制作的动漫预告片或样片，未来个人或小团队也有可能用类似工具创作动画。短期内更关注其对内容市场的搅动。",
+      "actionSuggestion": {
+        "learning": "学习 AI 搜索、内容分发、推荐入口和平台如何理解用户需求。",
+        "observe": "观察它是否改变搜索入口、内容发现方式、创作者分发逻辑和用户获取信息的路径。",
+        "try": "可以观察产品入口是否对你的账号开放，用非敏感主题做低风险体验；不要把单次结果当作稳定分发规律。",
+        "noAnxiety": "信息仍有不确定性，不需要根据单条消息做决定，等官方确认或第三方评测。"
+      },
+      "contentAngles": [
+        "AI 动漫上院线，是赚噱头还是真变革？",
+        "当人人都能用 AI 拍动画，传统动画师怎么办？"
+      ],
+      "tags": [
+        "AI 视频生成",
+        "动漫",
+        "IP 改编",
+        "番茄小说",
+        "影视",
+        "AI 动漫",
+        "院线",
+        "字节跳动"
+      ],
+      "selectedLevel": "watchlist"
+    },
+    {
+      "id": "2026-05-18-2030-05-bpcf9y",
+      "date": "2026-05-18",
+      "batch": "2030",
+      "title": "腾讯 AI 设计智能体 Ardot 公测：一句话生成可编辑设计稿并一键转代码",
+      "url": "https://www.ithome.com/0/951/677.htm",
+      "sourceName": "AIHOT Virxact Selected",
+      "originalSource": "IT之家",
+      "sourcePriority": "P3",
+      "field": "AI编程",
+      "factStatus": "国内媒体报道，重大结论需交叉验证（原始来源IT之家）；不确定性：confirmed: 腾讯云公测 Ardot 平台，支持一句话生成设计稿、组件库调用、导入 Figma、一键转代码；confirmed: 微信小程序即将上线；needsVerification: 公测规模、实际生成质量和稳定性需实测；needsVerification: 代码还原的准确率和对复杂设计的支持程度未知；shouldNotBeStatedAsFact: 不能声称其已经达到专业设计师水平或完全替代人工",
+      "importanceLevel": "今日重点",
+      "summary": "腾讯 Ardot 公测，让普通人用说话就能生成设计稿和代码，设计门槛大幅降低，值得立刻试试。",
+      "industryJudgement": "若能力成熟，可能改变设计师的工作流，让产品经理、开发者直接生成初稿，设计师转向更高级的创意和规范工作。同时也可能催生新的协作模式。",
+      "learningValue": "这条新闻帮我理解：代码行为、工具链和工程流程，正在成为 AI 时代重要的数据与生产力资产。",
+      "ordinaryPeopleAngle": "产品、运营、小团队甚至个人可以直接用 Ardot 快速产出 App 界面或网站原型，降低外包成本，适合非设计背景的普通人。",
+      "actionSuggestion": {
+        "learning": "学习 AI 编程工具链、代码行为数据、工程流程自动化和开发者生态的基本逻辑。",
+        "observe": "观察是否有真实开发者采用、官方文档、开源仓库、插件生态、企业代码流程案例和安全边界。",
+        "try": "如果有官方文档、示例仓库或公开入口，可以用非核心项目做小范围测试；不要直接接入重要生产流程。",
+        "noAnxiety": "信息仍有不确定性，不需要根据单条消息做决定，等官方确认或第三方评测。"
+      },
+      "contentAngles": [
+        "Ardot 会取代初级 UI 设计师吗？",
+        "从一句话到代码，产品经理的未来工作流？"
+      ],
+      "tags": [
+        "AI 设计",
+        "Agent",
+        "设计转代码",
+        "腾讯",
+        "低代码",
+        "公测",
+        "腾讯云",
+        "AI编程、普通人用 AI、AI 行业趋势"
+      ],
+      "selectedLevel": "watchlist"
+    },
+    {
+      "id": "2026-05-18-2030-06-ktemvc",
+      "date": "2026-05-18",
+      "batch": "2030",
+      "title": "Meta AI 眼镜推出针对残障人士的无障碍新功能",
+      "url": "https://about.fb.com/news/2026/05/meta-ai-wearables-changing-the-game-for-disabled-people/",
+      "sourceName": "Meta AI Blog",
+      "originalSource": "",
+      "sourcePriority": "P0",
+      "field": "硬件",
+      "factStatus": "官方确认；行业影响仍需结合第三方反馈判断",
+      "importanceLevel": "今日重点",
+      "summary": "Meta 为 AI 眼镜增加无障碍功能，帮助残障人士更好感知世界，体现技术向善，但国内暂不可用。",
+      "industryJudgement": "为 AI 眼镜开拓了教育、辅助生活等新市场，可能促进政府、医疗机构采购，同时激励竞争对手跟进类似功能。",
+      "learningValue": "这条新闻帮我理解：本地推理和端侧 AI 的价值在于隐私、低延迟、离线可用和硬件门槛，而不只是把模型搬到电脑上。",
+      "ordinaryPeopleAngle": "国内用户暂时无法使用 Meta 眼镜，但关注其理念，可期待未来国内厂商在 AI 眼镜上加类似功能。",
+      "actionSuggestion": {
+        "learning": "学习端侧 AI、云端 AI、本地数据处理和设备能力调用的区别。",
+        "observe": "观察是否支持本地运行、数据是否离开设备、离线能力和设备调用边界。",
+        "try": "暂无，不必强行动手。",
+        "noAnxiety": "这条新闻短期离普通人较远，不需要马上行动，先当作行业温度计。"
+      },
+      "contentAngles": [
+        "AI 眼镜如何改变残障人士的生活？",
+        "技术向善是营销还是实际需求？"
+      ],
+      "tags": [
+        "AI 眼镜",
+        "无障碍",
+        "Meta",
+        "可穿戴",
+        "技术向善",
+        "硬件、普通人用 AI、AI 行业趋势"
+      ],
+      "selectedLevel": "watchlist"
+    },
+    {
+      "id": "2026-05-18-2030-07-c1ainy",
+      "date": "2026-05-18",
+      "batch": "2030",
+      "title": "Siri 或将在 iOS 27 中支持自动删除聊天记录",
+      "url": "https://www.theverge.com/tech/932207/siri-apple-intelligence-auto-deleting-chats",
+      "sourceName": "The Verge AI",
+      "originalSource": "",
+      "sourcePriority": "P1",
+      "field": "大模型",
+      "factStatus": "权威媒体报道；如涉及产品功能、参数、价格或开放范围，仍需以官方页面为准；不确定性：confirmed: The Verge 报道该消息，源自 Bloomberg 的 Mark Gurman；confirmed: iOS 27 中的 Siri 将提供 30 天、1 年或永久保存聊天记录的选项；needsVerification: 正式发布前细节可能变化；needsVerification: 隐私保护的具体实现和数据处理方式待官方说明；shouldNotBeStatedAsFact: 不能断言苹果一定会如期推出或功能不缩水",
+      "importanceLevel": "今日重点",
+      "summary": "Siri 或在 iOS 27 提供聊天记录自动删除选项，苹果用隐私策略差异吸引用户，但短期无法体验。",
+      "industryJudgement": "可能迫使竞争对手跟进隐私选项，同时巩固苹果在隐私领域的品牌，但可能牺牲部分个性化体验。",
+      "learningValue": "这条新闻帮我理解：大模型落地不只看参数，还要看部署方式、API、成本、权限边界和生态接入。",
+      "ordinaryPeopleAngle": "现在就能意识到未来 Siri 可能会更像 ChatGPT，且更保护隐私，适合处理敏感对话。对于苹果用户是潜在升级吸引点。",
+      "actionSuggestion": {
+        "learning": "学习模型部署方式、API 调用、成本结构、权限边界和生态接入方式。",
+        "observe": "观察 API 是否开放、价格是否清晰、权限边界是否明确、是否有生态合作和真实应用案例。",
+        "try": "暂无，不必强行动手；这类新闻更适合先学习概念和观察后续信号。",
+        "noAnxiety": "信息仍有不确定性，不需要根据单条消息做决定，等官方确认或第三方评测。"
+      },
+      "contentAngles": [
+        "AI 隐私：保存聊天记录是为了更好服务还是监视？",
+        "苹果的隐私策略能成为 AI 大战的杀手锏吗？"
+      ],
+      "tags": [
+        "Siri",
+        "隐私",
+        "iOS 27",
+        "苹果",
+        "聊天记录",
+        "数据控制",
+        "大模型、普通人用 AI、AI 行业趋势"
+      ],
+      "selectedLevel": "watchlist"
+    },
+    {
+      "id": "2026-05-18-2030-08-f7m9f1",
+      "date": "2026-05-18",
+      "batch": "2030",
+      "title": "AI 淘金热下的分水岭：赢家与输家已现",
+      "url": "https://techcrunch.com/2026/05/16/the-haves-and-have-nots-of-the-ai-gold-rush/",
+      "sourceName": "TechCrunch AI",
+      "originalSource": "",
+      "sourcePriority": "P1",
+      "field": "商业化",
+      "factStatus": "权威媒体报道；如涉及产品功能、参数、价格或开放范围，仍需以官方页面为准；不确定性：confirmed: TechCrunch 发表行业分析文章，讨论 AI 热潮中的贫富分化现象；needsVerification: 列出的具体企业数据和案例需核实原始财报；shouldNotBeStatedAsFact: 行业分析带有观点性质，不宜当作投资建议",
+      "importanceLevel": "今日重点",
+      "summary": "AI 行业并非遍地黄金，赢家通吃效应显现，初创公司生存压力加大。",
+      "industryJudgement": "可能加速 AI 初创公司倒闭或并购潮，加强巨头垄断，影响创新活力。",
+      "learningValue": "这条新闻帮我理解：AI 商业化正在从简单订阅，走向 API、企业采购和能交付结果的高价值任务。",
+      "ordinaryPeopleAngle": "普通人可从中理解 AI 行业现状：不是所有公司都成功，择业或投资时需冷静。",
+      "actionSuggestion": {
+        "learning": "学习 AI 产品定价、API 计费、企业采购和任务交付模式。",
+        "observe": "关注 TechCrunch 等对 AI 初创公司倒闭和融资的后续报道。",
+        "try": "暂无，不必强行动手。",
+        "noAnxiety": "这条新闻短期离普通人较远，不需要马上行动，先当作行业温度计。"
+      },
+      "contentAngles": [
+        "AI 公司倒闭潮要来了吗？普通从业者如何自保？",
+        "为什么 AI 这么火，赚钱的却是少数？"
+      ],
+      "tags": [
+        "行业分析",
+        "两极分化",
+        "商业化",
+        "泡沫",
+        "AI 行业",
+        "分化",
+        "就业",
+        "创业"
+      ],
+      "selectedLevel": "watchlist"
+    },
+    {
+      "id": "2026-05-18-2030-09-pyeuih",
+      "date": "2026-05-18",
+      "batch": "2030",
+      "title": "韩国 LetinAR 研发 AI 眼镜光学镜片，有望成为关键供应商",
+      "url": "https://techcrunch.com/2026/05/18/south-koreas-letinar-is-building-the-optics-behind-ai-glasses/",
+      "sourceName": "TechCrunch AI",
+      "originalSource": "",
+      "sourcePriority": "P1",
+      "field": "硬件",
+      "factStatus": "权威媒体报道；如涉及产品功能、参数、价格或开放范围，仍需以官方页面为准；不确定性：confirmed: TechCrunch 报道韩国 LetinAR 为 AI 眼镜开发微型光学镜片；needsVerification: 量产时间表、客户订单和实际性能待确认；shouldNotBeStatedAsFact: 不能断言其已成为行业标准或唯一选择",
+      "importanceLevel": "今日重点",
+      "summary": "韩国 LetinAR 解决 AI 眼镜的光学难题，有望成为关键供应商，加速眼镜普及。",
+      "industryJudgement": "可能降低 AI 眼镜成本，推动 Meta、苹果等巨头加速产品迭代，带动整条供应链。",
+      "learningValue": "这条新闻帮我理解：本地推理和端侧 AI 的价值在于隐私、低延迟、离线可用和硬件门槛，而不只是把模型搬到电脑上。",
+      "ordinaryPeopleAngle": "短期内与普通人无关，但预示着轻薄、便宜的 AI 眼镜未来可能更早来到我们身边。",
+      "actionSuggestion": {
+        "learning": "学习端侧 AI、云端 AI、本地数据处理和设备能力调用的区别。",
+        "observe": "观察是否支持本地运行、数据是否离开设备、离线能力和设备调用边界。",
+        "try": "暂无，不必强行动手。",
+        "noAnxiety": "这条新闻短期离普通人较远，不需要马上行动，先当作行业温度计。"
+      },
+      "contentAngles": [
+        "AI 眼镜离我们还有多远？解决了光学就够了吗？",
+        "供应链之战：谁在 AI 硬件潮中闷声发财？"
+      ],
+      "tags": [
+        "AI 眼镜",
+        "光学",
+        "供应链",
+        "LetinAR",
+        "硬件",
+        "硬件、普通人用 AI、AI 行业趋势"
+      ],
+      "selectedLevel": "watchlist"
+    },
+    {
+      "id": "2026-05-18-2030-10-e0feam",
+      "date": "2026-05-18",
+      "batch": "2030",
+      "title": "GitHub 试验通用无障碍 Agent：学习构建 AI 可访问性工具",
+      "url": "https://github.blog/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/",
+      "sourceName": "GitHub Blog",
+      "originalSource": "",
+      "sourcePriority": "P0",
+      "field": "Agent",
+      "factStatus": "官方确认；行业影响仍需结合第三方反馈判断",
+      "importanceLevel": "今日重点",
+      "summary": "GitHub 实验让 AI Agent 自动检查和修复代码无障碍问题，提升应用包容性。",
+      "industryJudgement": "可能推动开发者社区更重视代码的无障碍化，若集成到 CI/CD 流水线，可大幅提升产品包容性。",
+      "learningValue": "这条新闻帮我理解：AI 正从回答问题走向执行任务，竞争点从模型能力变成工作流接入能力。",
+      "ordinaryPeopleAngle": "对非开发人员无直接影响，但对开发者是重要信号：未来写代码时 AI 会帮你考虑无障碍问题。",
+      "actionSuggestion": {
+        "learning": "学习 Agent 工作流设计：目标理解、工具调用、状态记忆和结果校验。",
+        "observe": "观察它是否能完成真实跨应用任务、是否有权限边界、是否有第三方评测和稳定用户案例。",
+        "try": "暂无，不必强行动手。",
+        "noAnxiety": "这条新闻短期离普通人较远，不需要马上行动，先当作行业温度计。"
+      },
+      "contentAngles": [
+        "AI 如何帮助开发者写出更包容的代码？",
+        "无障碍 Agent 能否减少数字鸿沟？"
+      ],
+      "tags": [
+        "Agent",
+        "无障碍",
+        "GitHub Copilot",
+        "AI 编程",
+        "GitHub",
+        "代码质量",
+        "Agent、普通人用 AI、AI 行业趋势"
+      ],
+      "selectedLevel": "watchlist"
+    }
+  ]
+}

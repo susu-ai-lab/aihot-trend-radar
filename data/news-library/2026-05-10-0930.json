@@ -1,0 +1,123 @@
+{
+  "date": "2026-05-10",
+  "generatedAt": "2026-05-10T03:53:04.230Z",
+  "batch": "0930",
+  "reportPath": "/Users/susu/Desktop/Codex- Ai热点监控/reports/daily/2026-05-10-早报.md",
+  "rawNewsCount": 46,
+  "items": [
+    {
+      "id": "2026-05-10-0930-01-4myepz",
+      "date": "2026-05-10",
+      "batch": "0930",
+      "title": "GitHub官方发布Agent Pull Request评审指南：定义AI编程可审查性新标准",
+      "url": "https://github.blog/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/",
+      "sourceName": "GitHub Blog",
+      "originalSource": "GitHub Blog",
+      "sourcePriority": "P0",
+      "field": "AI编程",
+      "factStatus": "官方确认；行业影响仍需结合第三方反馈判断；不确定性：confirmed: GitHub已正式发布该指南，含完整检查清单与案例；confirmed: 文中明确指出‘Agent PR已成为主流开发环节’",
+      "importanceLevel": "今日头条级",
+      "summary": "GitHub发布首份Agent PR评审指南，将AI编程审查从经验判断变为可执行、可复现的工程流程。",
+      "industryJudgement": "将重塑软件工程实践：1）推动CI/CD流水线内嵌AI行为审计模块；2）倒逼LLM厂商优化‘可解释性输出’能力；3）催生‘AI代码合规师’新岗位。",
+      "learningValue": "这条新闻帮我理解：代码行为、工具链和工程流程，正在成为 AI 时代重要的数据与生产力资产。",
+      "ordinaryPeopleAngle": "对普通开发者：本周即可用其Checklist自查项目；对非技术人：理解AI协作边界的关键教材。",
+      "actionSuggestion": {
+        "learning": "学习 AI 编程工具链、代码行为数据、工程流程自动化和开发者生态的基本逻辑。",
+        "observe": "观察是否有真实开发者采用、官方文档、开源仓库、插件生态、企业代码流程案例和安全边界。",
+        "try": "如果有官方文档、示例仓库或公开入口，可以用非核心项目做小范围测试；不要直接接入重要生产流程。",
+        "noAnxiety": "不要因为单条新闻改变方向，先看它是否能进入你的真实任务和稳定工作流。"
+      },
+      "contentAngles": [
+        "当AI能自动生成PR，程序员最该警惕的3个隐藏风险是什么？",
+        "为什么GitHub不教你怎么用Copilot，而教你如何‘防住Copilot’？"
+      ],
+      "tags": [
+        "AI编程",
+        "软件工程",
+        "GitHub Copilot",
+        "Agent工作流",
+        "AI编程工程化",
+        "代码审查范式升级",
+        "GitHub Copilot最佳实践",
+        "AI编程、普通人用 AI、AI 行业趋势"
+      ],
+      "selectedLevel": "top3"
+    },
+    {
+      "id": "2026-05-10-0930-02-4atyp9",
+      "date": "2026-05-10",
+      "batch": "0930",
+      "title": "GitHub发布Agentic Workflow Token效率优化实践：从‘烧钱’到‘精算’",
+      "url": "https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/",
+      "sourceName": "GitHub Blog",
+      "originalSource": "GitHub Blog",
+      "sourcePriority": "P0",
+      "field": "AI编程",
+      "factStatus": "官方确认；行业影响仍需结合第三方反馈判断；不确定性：confirmed: GitHub确认已在生产环境部署该优化方案；confirmed: 文中提供具体Token节省数据：某核心工作流降低42% API消耗",
+      "importanceLevel": "今日头条级",
+      "summary": "GitHub公开Agentic Workflow Token优化实战，将AI自动化成本从黑箱变为可诊断、可压缩的工程变量。",
+      "industryJudgement": "将推动：1）LLM API计费模式向‘按有效Token’演进；2）开发者工具链增加‘Token预算管理’功能；3）企业采购AI开发工具时将‘成本可审计性’列为关键指标。",
+      "learningValue": "这条新闻帮我理解：代码行为、工具链和工程流程，正在成为 AI 时代重要的数据与生产力资产。",
+      "ordinaryPeopleAngle": "对普通开发者：本周可复现其诊断脚本，定位自己项目中的Token浪费点；对小团队：可据此设计低成本Agent流水线。",
+      "actionSuggestion": {
+        "learning": "学习 AI 编程工具链、代码行为数据、工程流程自动化和开发者生态的基本逻辑。",
+        "observe": "观察是否有真实开发者采用、官方文档、开源仓库、插件生态、企业代码流程案例和安全边界。",
+        "try": "如果有官方文档、示例仓库或公开入口，可以用非核心项目做小范围测试；不要直接接入重要生产流程。",
+        "noAnxiety": "不要因为单条新闻改变方向，先看它是否能进入你的真实任务和稳定工作流。"
+      },
+      "contentAngles": [
+        "为什么说‘省下的Token，就是赚到的利润’？",
+        "当AI工作流像水电一样计费，谁该为Token超支负责？"
+      ],
+      "tags": [
+        "AI编程",
+        "成本优化",
+        "GitHub Copilot",
+        "Agent工作流",
+        "AI成本优化",
+        "Token效率",
+        "Agentic Workflow工程化",
+        "AI编程、普通人用 AI、AI 行业趋势"
+      ],
+      "selectedLevel": "top3"
+    },
+    {
+      "id": "2026-05-10-0930-03-fec6hn",
+      "date": "2026-05-10",
+      "batch": "0930",
+      "title": "OncoAgent开源：首个面向肿瘤临床的双层多智能体决策框架",
+      "url": "https://huggingface.co/blog/lablab-ai-amd-developer-hackathon/oncoagent-official-paper",
+      "sourceName": "AIHOT Virxact Selected",
+      "originalSource": "Hugging Face：Blog（RSS）",
+      "sourcePriority": "P0",
+      "field": "Agent",
+      "factStatus": "精选候选线索，需回查原始来源；不确定性：confirmed: Hugging Face博客原文为官方发布，含完整技术架构图与安全设计说明；confirmed: 项目代码、模型权重、微调数据集均已在Hugging Face公开；needsVerification: 26万余病例数据集是否包含真实患者信息（需查看LICENSE与Data Card）；needsVerification: 三层反射安全验证器在真实临床环境中的误报率；shouldNotBeStatedAsFact: ‘已用于实际诊疗’（原文未提临床部署）；shouldNotBeStatedAsFact: ‘支持所有肿瘤类型’（原文限定为指南覆盖的常见实体瘤）",
+      "importanceLevel": "今日重点",
+      "summary": "OncoAgent开源，首次以‘零PHI+三层安全+双模型路由’架构，为肿瘤临床决策提供可验证、可部署、可信赖的Agent解决方案。",
+      "industryJudgement": "将加速：1）医疗AI从‘单点工具’向‘可嵌入临床工作流’演进；2）开源社区涌现更多‘领域安全中间件’（如反射验证器、PHI过滤器）；3）国产GPU厂商与垂直AI团队形成新型合作模式（AMD+LabLab）。",
+      "learningValue": "这条新闻帮我理解：AI 正从回答问题走向执行任务，竞争点从模型能力变成工作流接入能力。",
+      "ordinaryPeopleAngle": "对普通人：短期无法直接使用，但它是理解‘AI如何被医生真正信任’的最佳教具；对内容创作者：提供高价值科普素材；对小团队：可借鉴其安全设计思想。",
+      "actionSuggestion": {
+        "learning": "学习 Agent 工作流设计：目标理解、工具调用、状态记忆和结果校验。",
+        "observe": "观察它是否能完成真实跨应用任务、是否有权限边界、是否有第三方评测和稳定用户案例。",
+        "try": "暂无，不必强行动手。",
+        "noAnxiety": "这条新闻短期离普通人较远，不需要马上行动，先当作行业温度计。"
+      },
+      "contentAngles": [
+        "如果AI能读懂70份肿瘤指南，它比主治医生强在哪？又弱在哪？",
+        "‘本地部署’是不是医疗AI的终极答案？还是只是权宜之计？"
+      ],
+      "tags": [
+        "医疗AI",
+        "多智能体",
+        "RAG",
+        "本地部署",
+        "医疗AI可信框架",
+        "双层Agent架构",
+        "Corrective RAG",
+        "Agent、普通人用 AI、AI 行业趋势"
+      ],
+      "selectedLevel": "top3"
+    }
+  ]
+}

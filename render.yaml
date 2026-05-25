@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: aihot-trend-radar
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run web
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: AI_PROVIDER
+        value: dashscope
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_BASE_URL
+        value: https://dashscope.aliyuncs.com/compatible-mode/v1
+      - key: AI_MODEL
+        value: qwen-plus
+      - key: AI_FILTER_MODEL
+        value: qwen-turbo
+      - key: ANALYSIS_MODE
+        value: two_stage

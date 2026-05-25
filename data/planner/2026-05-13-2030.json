@@ -1,0 +1,271 @@
+{
+  "generatedAt": "2026-05-16T07:55:44.168Z",
+  "sourceCoverage": {
+    "p0Official": 1,
+    "p0Social": 0,
+    "p1Authoritative": 0,
+    "p2Aihot": 1,
+    "p3Domestic": 3,
+    "p4Community": 0,
+    "unknown": 4,
+    "skippedSources": [],
+    "failedSources": []
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "Google将Gemini Intelligence深度嵌入Android 17，实现手机端Agent常态化",
+        "Anthropic发布CLUE威胁检测平台：用Claude Code一天内构建AI安全Agent"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 5,
+      "status": "covered",
+      "relatedTitles": [
+        "Medicare推出首个专为AI Agent设计的医保支付模型ACCESS",
+        "Google将Gemini Intelligence深度嵌入Android 17，实现手机端Agent常态化",
+        "Anthropic发布CLUE威胁检测平台：用Claude Code一天内构建AI安全Agent",
+        "阿里发布AI店小蜜：电商首个售前售后全链路客服Agent",
+        "NVIDIA与SAP联合发布企业级专用Agent安全框架"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 1,
+      "status": "weak",
+      "relatedTitles": [
+        "NVIDIA与SAP联合发布企业级专用Agent安全框架"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 3,
+      "status": "covered",
+      "relatedTitles": [
+        "Medicare推出首个专为AI Agent设计的医保支付模型ACCESS",
+        "GitHub Copilot个体订阅制结构性升级：Pro+ Flex配额与Max新计划",
+        "阿里发布AI店小蜜：电商首个售前售后全链路客服Agent"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 3,
+      "status": "covered",
+      "relatedTitles": [
+        "Medicare推出首个专为AI Agent设计的医保支付模型ACCESS",
+        "Anthropic发布CLUE威胁检测平台：用Claude Code一天内构建AI安全Agent",
+        "NVIDIA与SAP联合发布企业级专用Agent安全框架"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "GitHub Copilot个体订阅制结构性升级：Pro+ Flex配额与Max新计划",
+        "Anthropic发布CLUE威胁检测平台：用Claude Code一天内构建AI安全Agent"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "阿里发布AI店小蜜：电商首个售前售后全链路客服Agent",
+        "NVIDIA与SAP联合发布企业级专用Agent安全框架"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "Google将Gemini Intelligence深度嵌入Android 17，实现手机端Agent常态化",
+        "Thinking Machines发布‘交互模型’：打破AI‘回合制’枷锁"
+      ]
+    }
+  },
+  "backfillPlan": [
+    {
+      "gapType": "source:P0",
+      "reason": "P0 官方源候选偏少，目前 1 条，可能导致日报缺少一手信号。",
+      "suggestedTools": [
+        "searchOfficialDocs",
+        "searchAihotVirxact"
+      ],
+      "queries": [
+        "OpenAI Anthropic xAI DeepMind GitHub Hugging Face official AI news"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Anthropic",
+        "xAI",
+        "Google DeepMind",
+        "GitHub",
+        "Hugging Face"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "保持现有候选池，不编造官方动态；相关主题降级为继续观察。"
+    },
+    {
+      "gapType": "source:P1",
+      "reason": "P1 权威媒体候选偏少，目前 0 条，行业判断可能缺少交叉验证。",
+      "suggestedTools": [
+        "searchReuters",
+        "searchAuthorityMedia"
+      ],
+      "queries": [
+        "Reuters AI latest",
+        "TechCrunch AI latest",
+        "The Verge AI latest",
+        "MIT Technology Review AI"
+      ],
+      "expectedSources": [
+        "Reuters",
+        "TechCrunch",
+        "The Verge",
+        "MIT Technology Review",
+        "VentureBeat"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "对缺少权威交叉验证的内容标注待确认，避免进入今日重点。"
+    },
+    {
+      "gapType": "topic:大模型",
+      "reason": "大模型 / 模型公司格局 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchOfficialDocs",
+        "searchAihotVirxact"
+      ],
+      "queries": [
+        "OpenAI model update",
+        "Anthropic Claude news",
+        "DeepSeek Qwen Kimi 大模型 最新"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Anthropic",
+        "DeepSeek",
+        "Qwen",
+        "Kimi"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:算力",
+      "reason": "算力 / 芯片 / 数据中心 覆盖为 weak，候选数 1，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchReuters",
+        "searchAuthorityMedia"
+      ],
+      "queries": [
+        "AI data center power Reuters",
+        "NVIDIA AI chip data center",
+        "AI 算力 数据中心 电力"
+      ],
+      "expectedSources": [
+        "NVIDIA",
+        "Reuters",
+        "The Verge",
+        "MIT Technology Review"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI编程",
+      "reason": "AI 编程 / 开发者生态 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchOfficialDocs",
+        "searchAihotVirxact"
+      ],
+      "queries": [
+        "AI coding developer tools GitHub",
+        "Claude Code GitHub Copilot latest",
+        "AI 编程 开发者工具"
+      ],
+      "expectedSources": [
+        "GitHub",
+        "Hugging Face",
+        "Anthropic",
+        "The Verge"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI办公",
+      "reason": "AI 办公 / 企业服务 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI office enterprise SaaS latest",
+        "Microsoft 365 AI enterprise",
+        "AI 办公 企业服务"
+      ],
+      "expectedSources": [
+        "Microsoft",
+        "Google",
+        "TechCrunch",
+        "VentureBeat"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI硬件",
+      "reason": "AI 硬件 / 端侧 AI 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI hardware edge AI latest",
+        "AI glasses AI PC on-device",
+        "端侧AI AI硬件"
+      ],
+      "expectedSources": [
+        "Meta AI",
+        "NVIDIA",
+        "The Verge",
+        "TechCrunch"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:多模态",
+      "reason": "多模态 / 语音 / 视频 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "multimodal AI voice video latest",
+        "Runway Suno AI video audio",
+        "多模态 语音 视频 AI"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Runway",
+        "Suno",
+        "Google DeepMind"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    }
+  ]
+}

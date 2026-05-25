@@ -1,0 +1,74 @@
+{
+  "version": "v1",
+  "updatedAt": "2026-05-21T09:13:35.498Z",
+  "runs": [
+    {
+      "date": "2026-05-21",
+      "batch": "2030",
+      "status": "completed",
+      "qualityScore": 100,
+      "reportPath": "/Users/susu/Desktop/Codex- Ai热点监控/reports/daily/2026-05-21-晚报.md"
+    },
+    {
+      "date": "2026-05-21",
+      "batch": "2030",
+      "status": "failed",
+      "qualityScore": 7,
+      "reportPath": ""
+    },
+    {
+      "date": "2026-05-21",
+      "batch": "2030",
+      "status": "failed",
+      "qualityScore": 7,
+      "reportPath": ""
+    },
+    {
+      "date": "2026-05-21",
+      "batch": "0930",
+      "status": "completed",
+      "qualityScore": 100,
+      "reportPath": "/Users/susu/Desktop/Codex- Ai热点监控/reports/daily/2026-05-21-早报.md"
+    },
+    {
+      "date": "2026-05-20",
+      "batch": "2030",
+      "status": "completed",
+      "qualityScore": 100,
+      "reportPath": "/Users/susu/Desktop/Codex- Ai热点监控/reports/daily/2026-05-20-晚报.md"
+    },
+    {
+      "date": "2026-05-20",
+      "batch": "2030",
+      "status": "completed",
+      "qualityScore": 100,
+      "reportPath": "/Users/susu/Desktop/Codex- Ai热点监控/reports/daily/2026-05-20-晚报.md"
+    }
+  ],
+  "lessons": [
+    "模型失败时应中止正式日报，而不是生成保底日报冒充正式结果。"
+  ],
+  "nextActions": [
+    "保持本地预筛选，把 DeepSeek 排序输入控制在 20-25 条。",
+    "若关键主题 weak/missing，优先用已有 P0/P1 RSS 和 AIHOT Virxact 补查，再进入排序。",
+    "高质量候选未入选时，检查是否被同主题重复新闻挤掉，必要时提升主题多样性规则。",
+    "优先排查失败步骤，缩小 DeepSeek 输入或继续拆分分析任务。"
+  ],
+  "selectionEvaluations": [
+    {
+      "date": "2026-05-21",
+      "batch": "2030",
+      "score": 85,
+      "qualityLevel": "good",
+      "filePath": "/Users/susu/Desktop/Codex- Ai热点监控/data/selection-evaluator/2026-05-21-2030.json"
+    }
+  ],
+  "plannerLessons": [
+    "主题 weak/missing 时，Planner 应先补查已有 P0/P1 RSS、AIHOT Virxact 和本地库，再允许生成正式日报。"
+  ],
+  "selectionLessons": [
+    "candidateQualityScore 高但未入选的 P0/P1 新闻，应在 Evaluator 中触发复查，避免排序误伤。"
+  ],
+  "analysisLessons": [],
+  "sourceLessons": []
+}

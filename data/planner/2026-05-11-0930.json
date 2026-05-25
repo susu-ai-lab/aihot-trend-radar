@@ -1,0 +1,301 @@
+{
+  "generatedAt": "2026-05-12T08:48:15.958Z",
+  "sourceCoverage": {
+    "p0Official": 3,
+    "p0Social": 0,
+    "p1Authoritative": 2,
+    "p2Aihot": 0,
+    "p3Domestic": 0,
+    "p4Community": 0,
+    "unknown": 0,
+    "skippedSources": [],
+    "failedSources": []
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "OpenAI正式成立Deployment Company（DeployCo），聚焦企业级AI规模化部署",
+        "Meta官宣成为戛纳电影节2026官方合作伙伴，强化AI+影视内容生态"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "Cowboy Space获2.75亿美元融资，目标建造专用于发射AI数据中心卫星的火箭",
+        "NVIDIA CEO黄仁勋在CMU毕业演讲：‘你的职业生涯始于AI革命开端’"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "OpenAI正式成立Deployment Company（DeployCo），聚焦企业级AI规模化部署",
+        "Cowboy Space获2.75亿美元融资，目标建造专用于发射AI数据中心卫星的火箭"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "OpenAI正式成立Deployment Company（DeployCo），聚焦企业级AI规模化部署",
+        "MIT Tech Review深度报道：金融业AI应用呈现‘静默入侵’特征——员工自发使用，治理严重滞后"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 1,
+      "status": "weak",
+      "relatedTitles": [
+        "OpenAI正式成立Deployment Company（DeployCo），聚焦企业级AI规模化部署"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 1,
+      "status": "weak",
+      "relatedTitles": [
+        "Meta官宣成为戛纳电影节2026官方合作伙伴，强化AI+影视内容生态"
+      ]
+    }
+  },
+  "backfillPlan": [
+    {
+      "gapType": "source:P1",
+      "reason": "P1 权威媒体候选偏少，目前 2 条，行业判断可能缺少交叉验证。",
+      "suggestedTools": [
+        "searchReuters",
+        "searchAuthorityMedia"
+      ],
+      "queries": [
+        "Reuters AI latest",
+        "TechCrunch AI latest",
+        "The Verge AI latest",
+        "MIT Technology Review AI"
+      ],
+      "expectedSources": [
+        "Reuters",
+        "TechCrunch",
+        "The Verge",
+        "MIT Technology Review",
+        "VentureBeat"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "对缺少权威交叉验证的内容标注待确认，避免进入今日重点。"
+    },
+    {
+      "gapType": "topic:大模型",
+      "reason": "大模型 / 模型公司格局 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchOfficialDocs",
+        "searchAihotVirxact"
+      ],
+      "queries": [
+        "OpenAI model update",
+        "Anthropic Claude news",
+        "DeepSeek Qwen Kimi 大模型 最新"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Anthropic",
+        "DeepSeek",
+        "Qwen",
+        "Kimi"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:Agent",
+      "reason": "Agent / 工作流自动化 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI Agent workflow latest",
+        "enterprise agent automation",
+        "Agent 工具调用 工作流"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Anthropic",
+        "GitHub",
+        "TechCrunch"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:算力",
+      "reason": "算力 / 芯片 / 数据中心 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchReuters",
+        "searchAuthorityMedia"
+      ],
+      "queries": [
+        "AI data center power Reuters",
+        "NVIDIA AI chip data center",
+        "AI 算力 数据中心 电力"
+      ],
+      "expectedSources": [
+        "NVIDIA",
+        "Reuters",
+        "The Verge",
+        "MIT Technology Review"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:商业化融资",
+      "reason": "商业化 / 融资 / 企业采购 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchReuters",
+        "searchAuthorityMedia"
+      ],
+      "queries": [
+        "AI commercialization pricing enterprise",
+        "AI funding acquisition Reuters",
+        "AI 企业采购 订阅 付费"
+      ],
+      "expectedSources": [
+        "Reuters",
+        "Bloomberg",
+        "TechCrunch",
+        "The Information"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:政策安全",
+      "reason": "政策 / 安全 / 监管 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI safety regulation policy",
+        "AI copyright privacy regulation",
+        "AI 安全 监管 政策"
+      ],
+      "expectedSources": [
+        "Reuters",
+        "MIT Technology Review",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI编程",
+      "reason": "AI 编程 / 开发者生态 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchOfficialDocs",
+        "searchAihotVirxact"
+      ],
+      "queries": [
+        "AI coding developer tools GitHub",
+        "Claude Code GitHub Copilot latest",
+        "AI 编程 开发者工具"
+      ],
+      "expectedSources": [
+        "GitHub",
+        "Hugging Face",
+        "Anthropic",
+        "The Verge"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI办公",
+      "reason": "AI 办公 / 企业服务 覆盖为 weak，候选数 1，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI office enterprise SaaS latest",
+        "Microsoft 365 AI enterprise",
+        "AI 办公 企业服务"
+      ],
+      "expectedSources": [
+        "Microsoft",
+        "Google",
+        "TechCrunch",
+        "VentureBeat"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI硬件",
+      "reason": "AI 硬件 / 端侧 AI 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI hardware edge AI latest",
+        "AI glasses AI PC on-device",
+        "端侧AI AI硬件"
+      ],
+      "expectedSources": [
+        "Meta AI",
+        "NVIDIA",
+        "The Verge",
+        "TechCrunch"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:多模态",
+      "reason": "多模态 / 语音 / 视频 覆盖为 weak，候选数 1，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "multimodal AI voice video latest",
+        "Runway Suno AI video audio",
+        "多模态 语音 视频 AI"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Runway",
+        "Suno",
+        "Google DeepMind"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "generatedAt": "2026-05-11T13:46:10.460Z",
+  "sourceCoverage": {
+    "p0Official": 6,
+    "p0Social": 1,
+    "p1Authoritative": 8,
+    "p2Aihot": 10,
+    "p3Domestic": 14,
+    "p4Community": 12,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Anthropic Engineering",
+        "fetchMode": "manual",
+        "reason": "fetchMode not enabled in current fetcher"
+      },
+      {
+        "sourceName": "DeepSeek Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Qwen / 通义官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 20,
+      "status": "covered",
+      "relatedTitles": [
+        "AI工具批量生成知识产权申请材料引关注",
+        "OpenAI成立部署公司，助力企业AI应用落地",
+        "氪星晚报 ｜千问与淘宝打通，正式上线AI购物；泡泡玛特将在5月13日举行2026年一季度业务更新电话会",
+        "小块有大智慧？这下真成真了！",
+        "SenseNova U1图像生成模型登陆ComfyUI平台"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 9,
+      "status": "covered",
+      "relatedTitles": [
+        "氪星晚报 ｜千问与淘宝打通，正式上线AI购物；泡泡玛特将在5月13日举行2026年一季度业务更新电话会",
+        "SenseNova U1图像生成模型登陆ComfyUI平台",
+        "做AI漫剧的、搞Agent的、投硅谷的，5.20这些赛道顶流碰头了｜最新嘉宾阵容",
+        "腾讯混元Hy3预览版发布，专注复杂智能体任务",
+        "像素绽放PixelBloom 完成C轮融资：做全球AI视觉表达平台，更做能交方案的AI办公Agent"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 8,
+      "status": "covered",
+      "relatedTitles": [
+        "美股大型科技股盘前普跌，Arm跌超3%",
+        "OpenAI砸200亿美元买单，英伟达挑战者冲刺350亿美元估值IPO",
+        "理想整车研发负责人刘立国：说理想不重视技术，是大大的误解",
+        "硬氪专访 | 拿到行业最大单笔融资后，余轶南说万里长征才走了第一步",
+        "OTA 升级后续航减 200 KM，央视揭秘新能源汽车「锁电」真相；黄仁勋：别怕 AI，今天是应届生最好时机：微信测试「组合支付」功能｜极客早知道"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 14,
+      "status": "covered",
+      "relatedTitles": [
+        "There aren’t enough rockets for space data centers. Cowboy Space raised $275 million to build them.",
+        "氪星晚报 ｜千问与淘宝打通，正式上线AI购物；泡泡玛特将在5月13日举行2026年一季度业务更新电话会",
+        "像素绽放PixelBloom 完成C轮融资：做全球AI视觉表达平台，更做能交方案的AI办公Agent",
+        "OpenAI砸200亿美元买单，英伟达挑战者冲刺350亿美元估值IPO",
+        "理想整车研发负责人刘立国：说理想不重视技术，是大大的误解"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 8,
+      "status": "covered",
+      "relatedTitles": [
+        "AI工具批量生成知识产权申请材料引关注",
+        "Implementing advanced AI technologies in finance",
+        "氪星晚报 ｜千问与淘宝打通，正式上线AI购物；泡泡玛特将在5月13日举行2026年一季度业务更新电话会",
+        "理想整车研发负责人刘立国：说理想不重视技术，是大大的误解",
+        "Figure AI 发布新 demo：两个机器人点头致意，我们一起把被子拉开"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 25,
+      "status": "covered",
+      "relatedTitles": [
+        "AI工具批量生成知识产权申请材料引关注",
+        "There aren’t enough rockets for space data centers. Cowboy Space raised $275 million to build them.",
+        "3.3万星AI论文学习库，收录精选视频教程",
+        "小块有大智慧？这下真成真了！",
+        "SenseNova U1图像生成模型登陆ComfyUI平台"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 7,
+      "status": "covered",
+      "relatedTitles": [
+        "氪星晚报 ｜千问与淘宝打通，正式上线AI购物；泡泡玛特将在5月13日举行2026年一季度业务更新电话会",
+        "像素绽放PixelBloom 完成C轮融资：做全球AI视觉表达平台，更做能交方案的AI办公Agent",
+        "OpenAI 推出 DeployCo 以协助企业围绕智能构建业务",
+        "Figure AI 发布新 demo：两个机器人点头致意，我们一起把被子拉开",
+        "硬氪专访 | 拿到行业最大单笔融资后，余轶南说万里长征才走了第一步"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 3,
+      "status": "covered",
+      "relatedTitles": [
+        "硬氪专访 | 拿到行业最大单笔融资后，余轶南说万里长征才走了第一步",
+        "OTA 升级后续航减 200 KM，央视揭秘新能源汽车「锁电」真相；黄仁勋：别怕 AI，今天是应届生最好时机：微信测试「组合支付」功能｜极客早知道",
+        "8点1氪丨SK海力士回应“员工人均奖金达610万元”传闻；世界杯中国转播费从3亿美元腰斩到1.5亿；曝三星中国家电部门裁员补偿N+4，还送手机"
+      ]
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 10,
+      "status": "covered",
+      "relatedTitles": [
+        "AI工具批量生成知识产权申请材料引关注",
+        "3.3万星AI论文学习库，收录精选视频教程",
+        "SenseNova U1图像生成模型登陆ComfyUI平台",
+        "Meta at The Cannes Film Festival 2026",
+        "高效AI工作流：结合ChatGPT与PixVerse精准生成品牌香水广告"
+      ]
+    }
+  },
+  "backfillPlan": []
+}

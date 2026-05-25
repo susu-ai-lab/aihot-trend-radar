@@ -1,0 +1,505 @@
+{
+  "agent": "AIHOT Agent Loop",
+  "version": "v1",
+  "date": "2026-05-20",
+  "batch": "2030",
+  "generatedAt": "2026-05-20T15:10:18.061Z",
+  "status": "completed",
+  "goal": "生成可靠的 AI 行业日报，并沉淀可复盘的 Agent 运行轨迹。",
+  "reportPath": "/Users/susu/Desktop/Codex- Ai热点监控/reports/daily/2026-05-20-晚报.md",
+  "quality": {
+    "score": 100,
+    "publishable": true,
+    "rawNewsCount": 61,
+    "selectedCount": 10,
+    "top3Count": 3,
+    "lowCredibilityTop": 0,
+    "checks": {
+      "hasSummary": true,
+      "hasTop3": true,
+      "avoidsLowCredibilityTop": true,
+      "modelCompleted": true
+    }
+  },
+  "steps": [
+    {
+      "key": "fetch",
+      "name": "信源抓取",
+      "status": "done",
+      "summary": "抓取候选 61 条",
+      "detail": {
+        "count": 61,
+        "diagnostics": {
+          "rawSourceCoverage": {
+            "p0Official": 73,
+            "p0Social": 0,
+            "p1Authoritative": 29,
+            "p2Aihot": 10,
+            "p3Domestic": 14,
+            "p4Community": 11,
+            "unknown": 1,
+            "skippedSources": [
+              {
+                "sourceName": "Kimi / Moonshot Official",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "no_stable_news_feed"
+              },
+              {
+                "sourceName": "Kimi API Help / Docs",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "no_stable_changelog_feed"
+              },
+              {
+                "sourceName": "Qwen Blog",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "dynamic_page_no_stable_article_feed"
+              },
+              {
+                "sourceName": "腾讯混元官方",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "webpage source not implemented yet"
+              },
+              {
+                "sourceName": "智谱官方",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "webpage source not implemented yet"
+              },
+              {
+                "sourceName": "Reuters AI",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "webpage source not implemented yet"
+              },
+              {
+                "sourceName": "机器之心",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "webpage source not implemented yet"
+              },
+              {
+                "sourceName": "晚点 LatePost",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "webpage source not implemented yet"
+              },
+              {
+                "sourceName": "智东西",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "webpage source not implemented yet"
+              },
+              {
+                "sourceName": "甲子光年",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "webpage source not implemented yet"
+              },
+              {
+                "sourceName": "硅星人",
+                "fetchMode": "webpage",
+                "status": "not_implemented",
+                "reason": "webpage source not implemented yet"
+              }
+            ],
+            "failedSources": [
+              {
+                "sourceName": "Hugging Face Blog",
+                "fetchMode": "rss",
+                "status": "fetch_failed",
+                "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: read ECONNRESET | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: read ECONNRESET | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: read ECONNRESET"
+              },
+              {
+                "sourceName": "极客公园",
+                "fetchMode": "rss",
+                "status": "fetch_failed",
+                "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 3/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 3/3 failed: Request timed out after 30000ms"
+              },
+              {
+                "sourceName": "OpenAI News",
+                "fetchMode": "webpage",
+                "status": "fetch_failed",
+                "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+                "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+              },
+              {
+                "sourceName": "xAI News",
+                "fetchMode": "webpage",
+                "status": "fetch_failed",
+                "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+                "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+              }
+            ]
+          },
+          "failedSources": [
+            "Hugging Face Blog",
+            "极客公园",
+            "OpenAI News",
+            "xAI News"
+          ],
+          "skippedSources": [
+            "Kimi / Moonshot Official",
+            "Kimi API Help / Docs",
+            "Qwen Blog",
+            "腾讯混元官方",
+            "智谱官方",
+            "Reuters AI",
+            "机器之心",
+            "晚点 LatePost",
+            "智东西",
+            "甲子光年",
+            "硅星人"
+          ]
+        }
+      },
+      "at": "2026-05-20T15:13:18.463Z"
+    },
+    {
+      "key": "planner",
+      "name": "Planner v2",
+      "status": "done",
+      "summary": "补查计划 1 条",
+      "detail": {
+        "sourceCoverage": {
+          "p0Official": 14,
+          "p0Social": 0,
+          "p1Authoritative": 21,
+          "p2Aihot": 9,
+          "p3Domestic": 14,
+          "p4Community": 11,
+          "unknown": 1,
+          "skippedSources": [
+            {
+              "sourceName": "Kimi / Moonshot Official",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "no_stable_news_feed"
+            },
+            {
+              "sourceName": "Kimi API Help / Docs",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "no_stable_changelog_feed"
+            },
+            {
+              "sourceName": "Qwen Blog",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "dynamic_page_no_stable_article_feed"
+            },
+            {
+              "sourceName": "腾讯混元官方",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "webpage source not implemented yet"
+            },
+            {
+              "sourceName": "智谱官方",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "webpage source not implemented yet"
+            },
+            {
+              "sourceName": "Reuters AI",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "webpage source not implemented yet"
+            },
+            {
+              "sourceName": "机器之心",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "webpage source not implemented yet"
+            },
+            {
+              "sourceName": "晚点 LatePost",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "webpage source not implemented yet"
+            },
+            {
+              "sourceName": "智东西",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "webpage source not implemented yet"
+            },
+            {
+              "sourceName": "甲子光年",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "webpage source not implemented yet"
+            },
+            {
+              "sourceName": "硅星人",
+              "fetchMode": "webpage",
+              "status": "not_implemented",
+              "reason": "webpage source not implemented yet"
+            }
+          ],
+          "failedSources": [
+            {
+              "sourceName": "Hugging Face Blog",
+              "fetchMode": "rss",
+              "status": "fetch_failed",
+              "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: read ECONNRESET | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: read ECONNRESET | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: read ECONNRESET"
+            },
+            {
+              "sourceName": "极客公园",
+              "fetchMode": "rss",
+              "status": "fetch_failed",
+              "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 3/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 3/3 failed: Request timed out after 30000ms"
+            },
+            {
+              "sourceName": "OpenAI News",
+              "fetchMode": "webpage",
+              "status": "fetch_failed",
+              "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+              "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+            },
+            {
+              "sourceName": "xAI News",
+              "fetchMode": "webpage",
+              "status": "fetch_failed",
+              "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+              "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+            }
+          ]
+        },
+        "topicCoverage": {
+          "大模型": {
+            "label": "大模型 / 模型公司格局",
+            "count": 27,
+            "status": "covered",
+            "relatedTitles": [
+              "智象未来超两千亿参数图像大模型HiDream-O1-Image-Pro发布，融资持续提速",
+              "OpenAI和Google加大在新加坡的人工智能投资力度",
+              "氪星晚报｜2026福布斯中国人工智能科技企业TOP 50发布，中关村科金入选；三星劳资谈判破裂，威刚董事长称DRAM、NAND恐再掀涨价潮；新交所与中国银行签署新版战略合作备忘录",
+              "Qwen 2026大会：AI原生云架构蓝图发布",
+              "投资超 600 亿美元，孙正义豪赌 OpenAI 引发内部质疑\"迷信奥尔特曼如追星\""
+            ]
+          },
+          "Agent": {
+            "label": "Agent / 工作流自动化",
+            "count": 16,
+            "status": "covered",
+            "relatedTitles": [
+              "AI视频一致性始于动作之前",
+              "If Google can’t make AI agents useful, maybe no one can",
+              "氪星晚报｜2026福布斯中国人工智能科技企业TOP 50发布，中关村科金入选；三星劳资谈判破裂，威刚董事长称DRAM、NAND恐再掀涨价潮；新交所与中国银行签署新版战略合作备忘录",
+              "Qwen 2026大会：AI原生云架构蓝图发布",
+              "MSE AI调度器：让Agent自主工作"
+            ]
+          },
+          "算力": {
+            "label": "算力 / 芯片 / 数据中心",
+            "count": 11,
+            "status": "covered",
+            "relatedTitles": [
+              "太初元碁洪源：异构计算能力将成为未来AI算力基础设施的重要方向｜AIGC2026",
+              "金螳螂：目前未从事商业航天核心产业，亦未开展数据中心算力运营业务",
+              "氪星晚报｜2026福布斯中国人工智能科技企业TOP 50发布，中关村科金入选；三星劳资谈判破裂，威刚董事长称DRAM、NAND恐再掀涨价潮；新交所与中国银行签署新版战略合作备忘录",
+              "第四届中国AIGC产业峰会在京顺利举办！近20位行业大咖解码Agent与非共识机遇",
+              "长鑫科技更新招股书，碧桂园错失300亿"
+            ]
+          },
+          "商业化融资": {
+            "label": "商业化 / 融资 / 企业采购",
+            "count": 18,
+            "status": "covered",
+            "relatedTitles": [
+              "AI search startups are blowing up",
+              "Stability AI releases a new audio model that can create six-minute songs",
+              "智象未来超两千亿参数图像大模型HiDream-O1-Image-Pro发布，融资持续提速",
+              "Startup Battlefield 200 applications close in one week: Window to nominate and apply for the most promising startups ends May 27",
+              "NanoClaw creator turns down $20M buyout offer, raises $12M seed instead"
+            ]
+          },
+          "政策安全": {
+            "label": "政策 / 安全 / 监管",
+            "count": 19,
+            "status": "covered",
+            "relatedTitles": [
+              "It&#8217;s make or break time for AI labeling systems",
+              "If Google can’t make AI agents useful, maybe no one can",
+              "The biggest data center ever is becoming a huge problem in Utah",
+              "氪星晚报｜2026福布斯中国人工智能科技企业TOP 50发布，中关村科金入选；三星劳资谈判破裂，威刚董事长称DRAM、NAND恐再掀涨价潮；新交所与中国银行签署新版战略合作备忘录",
+              "欧盟委员会发布《欧盟人工智能法》高风险AI系统分类指导草案并开启公众咨询"
+            ]
+          },
+          "AI编程": {
+            "label": "AI 编程 / 开发者生态",
+            "count": 28,
+            "status": "covered",
+            "relatedTitles": [
+              "AI search startups are blowing up",
+              "Stability AI releases a new audio model that can create six-minute songs",
+              "智象未来超两千亿参数图像大模型HiDream-O1-Image-Pro发布，融资持续提速",
+              "Startup Battlefield 200 applications close in one week: Window to nominate and apply for the most promising startups ends May 27",
+              "NanoClaw creator turns down $20M buyout offer, raises $12M seed instead"
+            ]
+          },
+          "AI办公": {
+            "label": "AI 办公 / 企业服务",
+            "count": 9,
+            "status": "covered",
+            "relatedTitles": [
+              "金螳螂：目前未从事商业航天核心产业，亦未开展数据中心算力运营业务",
+              "氪星晚报｜2026福布斯中国人工智能科技企业TOP 50发布，中关村科金入选；三星劳资谈判破裂，威刚董事长称DRAM、NAND恐再掀涨价潮；新交所与中国银行签署新版战略合作备忘录",
+              "第四届中国AIGC产业峰会在京顺利举办！近20位行业大咖解码Agent与非共识机遇",
+              "长鑫科技更新招股书，碧桂园错失300亿",
+              "理想新L9上市72小时：老车主复购占大头，仍需从“家庭”破圈"
+            ]
+          },
+          "AI硬件": {
+            "label": "AI 硬件 / 端侧 AI",
+            "count": 4,
+            "status": "covered",
+            "relatedTitles": [
+              "Stability AI releases a new audio model that can create six-minute songs",
+              "氪星晚报｜2026福布斯中国人工智能科技企业TOP 50发布，中关村科金入选；三星劳资谈判破裂，威刚董事长称DRAM、NAND恐再掀涨价潮；新交所与中国银行签署新版战略合作备忘录",
+              "做出百万台割草机器人后，未岚大陆CEO决定让自己变得“不重要”｜硬氪专访",
+              "要做数字劳动力生产工厂，「未来式智能」完成Pre-A轮融资"
+            ]
+          },
+          "多模态": {
+            "label": "多模态 / 语音 / 视频",
+            "count": 16,
+            "status": "covered",
+            "relatedTitles": [
+              "AI视频一致性始于动作之前",
+              "It&#8217;s make or break time for AI labeling systems",
+              "智象未来超两千亿参数图像大模型HiDream-O1-Image-Pro发布，融资持续提速",
+              "SenseNova U1：同时思考文本与图像的AI",
+              "Qwen 2026大会：AI原生云架构蓝图发布"
+            ]
+          }
+        },
+        "backfillPlan": [
+          {
+            "priority": "low",
+            "gapType": "freshness",
+            "reason": "抓取失败源较多，目前 4 个，可能导致候选池时效性不足。",
+            "suggestedTools": [
+              "searchAIHOTVirxact",
+              "searchManualHotspots"
+            ],
+            "suggestedQueries": [
+              "today AI official updates failed sources"
+            ],
+            "expectedSourcePriority": [
+              "P0",
+              "P1",
+              "P2"
+            ],
+            "action": "search_aihot",
+            "shouldBlockReport": false
+          }
+        ]
+      },
+      "at": "2026-05-20T15:13:18.479Z"
+    },
+    {
+      "key": "backfill",
+      "name": "补查执行",
+      "status": "done",
+      "summary": "候选 61 -> 61 条",
+      "detail": {
+        "beforeCount": 61,
+        "afterCount": 61,
+        "backfillExecution": {
+          "executed": 0,
+          "addedCandidates": 0,
+          "unavailableTools": []
+        },
+        "unresolvedGaps": []
+      },
+      "at": "2026-05-20T15:13:18.480Z"
+    },
+    {
+      "key": "credibility",
+      "name": "Credibility Agent",
+      "status": "done",
+      "summary": "完成可信度预判 61 条",
+      "detail": {
+        "B": 27,
+        "C": 21,
+        "A": 13
+      },
+      "at": "2026-05-20T15:13:18.484Z"
+    },
+    {
+      "key": "historyDedup",
+      "name": "History Deduper",
+      "status": "done",
+      "summary": "完成历史去重 61 条",
+      "detail": {
+        "new": 52,
+        "seen_recently": 3,
+        "continued_development": 6
+      },
+      "at": "2026-05-20T15:13:18.542Z"
+    },
+    {
+      "key": "localPrefilter",
+      "name": "Local Prefilter",
+      "status": "done",
+      "summary": "DeepSeek 排序输入 61 -> 24 条",
+      "detail": {
+        "beforeCount": 61,
+        "afterCount": 24,
+        "targetRange": "20-25"
+      },
+      "at": "2026-05-20T15:13:18.555Z"
+    },
+    {
+      "key": "analysis",
+      "name": "DeepSeek 分层分析",
+      "status": "done",
+      "summary": "生成观察 10 条",
+      "detail": {
+        "selectedCount": 10,
+        "top3": [
+          "投资超 600 亿美元，孙正义豪赌 OpenAI 引发内部质疑“迷信奥尔特曼如追星”",
+          "Vera Arrives: NVIDIA’s First CPU Built for Agents Lands at Top AI Labs",
+          "马斯克诉OpenAI案因诉讼时效被驳回，陪审团一致裁决败诉"
+        ]
+      },
+      "at": "2026-05-20T15:28:33.978Z"
+    },
+    {
+      "key": "report",
+      "name": "报告沉淀",
+      "status": "done",
+      "summary": "已生成 /Users/susu/Desktop/Codex- Ai热点监控/reports/daily/2026-05-20-晚报.md",
+      "detail": {
+        "filePath": "/Users/susu/Desktop/Codex- Ai热点监控/reports/daily/2026-05-20-晚报.md"
+      },
+      "at": "2026-05-20T15:28:34.007Z"
+    },
+    {
+      "key": "push",
+      "name": "飞书推送",
+      "status": "done",
+      "summary": "已通过 webhook 推送",
+      "detail": {
+        "skipped": false,
+        "channel": "webhook",
+        "message": "success"
+      },
+      "at": "2026-05-20T15:28:34.597Z"
+    }
+  ],
+  "reflection": {
+    "completedSteps": 9,
+    "failedSteps": 0,
+    "lessons": [],
+    "nextActions": [
+      "保持本地预筛选，把 DeepSeek 排序输入控制在 20-25 条。 "
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,224 @@
+{
+  "generatedAt": "2026-05-16T08:07:04.913Z",
+  "sourceCoverage": {
+    "p0Official": 3,
+    "p0Social": 0,
+    "p1Authoritative": 3,
+    "p2Aihot": 1,
+    "p3Domestic": 1,
+    "p4Community": 0,
+    "unknown": 0,
+    "skippedSources": [],
+    "failedSources": []
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 5,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenAI官宣产品线大整合：ChatGPT、Codex与API合并为统一Agentic平台，Brockman全面接管产品战略",
+        "ChatGPT正式上线个人金融功能：支持Plaid直连银行账户，实时查看资产、支出、订阅与待付账单",
+        "Claude Code v2.1.143 发布：增强插件管理、后台会话稳定性与Windows/macOS兼容性",
+        "PwC宣布全面部署Claude构建企业级Agent，覆盖技术交付、并购执行与职能再造",
+        "容联云发布‘数字员工’级AI Agent平台，聚焦大模型联络中心场景"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 4,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenAI官宣产品线大整合：ChatGPT、Codex与API合并为统一Agentic平台，Brockman全面接管产品战略",
+        "GitHub发布实验性通用无障碍Agent：可自主理解并修复多模态交互障碍，面向残障开发者优化",
+        "PwC宣布全面部署Claude构建企业级Agent，覆盖技术交付、并购执行与职能再造",
+        "容联云发布‘数字员工’级AI Agent平台，聚焦大模型联络中心场景"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "ChatGPT正式上线个人金融功能：支持Plaid直连银行账户，实时查看资产、支出、订阅与待付账单",
+        "PwC宣布全面部署Claude构建企业级Agent，覆盖技术交付、并购执行与职能再造"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 1,
+      "status": "weak",
+      "relatedTitles": [
+        "YouTube将AI深伪检测（Likeness Detection）全面开放至所有18岁以上用户，上传自拍即可监控全站视频"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 3,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenAI官宣产品线大整合：ChatGPT、Codex与API合并为统一Agentic平台，Brockman全面接管产品战略",
+        "GitHub发布实验性通用无障碍Agent：可自主理解并修复多模态交互障碍，面向残障开发者优化",
+        "Claude Code v2.1.143 发布：增强插件管理、后台会话稳定性与Windows/macOS兼容性"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "PwC宣布全面部署Claude构建企业级Agent，覆盖技术交付、并购执行与职能再造",
+        "容联云发布‘数字员工’级AI Agent平台，聚焦大模型联络中心场景"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 0,
+      "status": "missing",
+      "relatedTitles": []
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "YouTube将AI深伪检测（Likeness Detection）全面开放至所有18岁以上用户，上传自拍即可监控全站视频",
+        "GitHub发布实验性通用无障碍Agent：可自主理解并修复多模态交互障碍，面向残障开发者优化"
+      ]
+    }
+  },
+  "backfillPlan": [
+    {
+      "gapType": "topic:算力",
+      "reason": "算力 / 芯片 / 数据中心 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchReuters",
+        "searchAuthorityMedia"
+      ],
+      "queries": [
+        "AI data center power Reuters",
+        "NVIDIA AI chip data center",
+        "AI 算力 数据中心 电力"
+      ],
+      "expectedSources": [
+        "NVIDIA",
+        "Reuters",
+        "The Verge",
+        "MIT Technology Review"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:商业化融资",
+      "reason": "商业化 / 融资 / 企业采购 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchReuters",
+        "searchAuthorityMedia"
+      ],
+      "queries": [
+        "AI commercialization pricing enterprise",
+        "AI funding acquisition Reuters",
+        "AI 企业采购 订阅 付费"
+      ],
+      "expectedSources": [
+        "Reuters",
+        "Bloomberg",
+        "TechCrunch",
+        "The Information"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:政策安全",
+      "reason": "政策 / 安全 / 监管 覆盖为 weak，候选数 1，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI safety regulation policy",
+        "AI copyright privacy regulation",
+        "AI 安全 监管 政策"
+      ],
+      "expectedSources": [
+        "Reuters",
+        "MIT Technology Review",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI办公",
+      "reason": "AI 办公 / 企业服务 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI office enterprise SaaS latest",
+        "Microsoft 365 AI enterprise",
+        "AI 办公 企业服务"
+      ],
+      "expectedSources": [
+        "Microsoft",
+        "Google",
+        "TechCrunch",
+        "VentureBeat"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:AI硬件",
+      "reason": "AI 硬件 / 端侧 AI 覆盖为 missing，候选数 0，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "AI hardware edge AI latest",
+        "AI glasses AI PC on-device",
+        "端侧AI AI硬件"
+      ],
+      "expectedSources": [
+        "Meta AI",
+        "NVIDIA",
+        "The Verge",
+        "TechCrunch"
+      ],
+      "priority": "high",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    },
+    {
+      "gapType": "topic:多模态",
+      "reason": "多模态 / 语音 / 视频 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchAihotVirxact",
+        "searchLocalNewsLibrary"
+      ],
+      "queries": [
+        "multimodal AI voice video latest",
+        "Runway Suno AI video audio",
+        "多模态 语音 视频 AI"
+      ],
+      "expectedSources": [
+        "OpenAI",
+        "Runway",
+        "Suno",
+        "Google DeepMind"
+      ],
+      "priority": "medium",
+      "decisionIfNotFound": "不为了主题均衡硬凑新闻；如果查不到可靠来源，该主题本日报弱化处理。"
+    }
+  ]
+}

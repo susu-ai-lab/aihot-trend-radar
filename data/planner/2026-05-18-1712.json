@@ -1,0 +1,254 @@
+{
+  "plannerVersion": "v2",
+  "generatedAt": "2026-05-18T09:12:10.446Z",
+  "sourceCoverage": {
+    "p0Official": 2,
+    "p0Social": 1,
+    "p1Authoritative": 11,
+    "p2Aihot": 10,
+    "p3Domestic": 15,
+    "p4Community": 12,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Anthropic Engineering",
+        "fetchMode": "manual",
+        "reason": "fetchMode not enabled in current fetcher"
+      },
+      {
+        "sourceName": "DeepSeek Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Qwen / 通义官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 3/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 11,
+      "status": "covered",
+      "relatedTitles": [
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "8B模型做生物实验：实验步骤顺序不乱、剂量无幻觉｜ICLR 2026",
+        "对话万成云商：发文章≠GEO优化，大模型不是喂什么就推什么",
+        "36氪首发 | 获超千万融资，「律动节拍」用演出票撬起千亿跨城观演赛道",
+        "阿里云推出HappyHorse视频生成模型"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 8,
+      "status": "covered",
+      "relatedTitles": [
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "腾讯 AI 设计智能体 Ardot 公测：一句话生成可编辑设计稿，一键转代码",
+        "36氪首发 | 获超千万融资，「律动节拍」用演出票撬起千亿跨城观演赛道",
+        "阿里云推出HappyHorse视频生成模型",
+        "开源工具揭露AI API中转站安全风险与检测差异"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 7,
+      "status": "covered",
+      "relatedTitles": [
+        "百度：一季度营收321亿元，AI业务收入136亿元",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "「宇石空间」完成5亿元A轮融资，今年计划交付三枚火箭，累计融资额已达10亿元｜36氪首发",
+        "8点1氪丨多款燃油车大降价，降幅最高近30%；蜜雪冰城上线黄仁勋同款饮品；“巴菲特慈善午餐”回归，获拍900万美元",
+        "Anthropic Claude 5天攻破Apple M5 macOS内核漏洞：5年数十亿防线，被AI一举击穿"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 16,
+      "status": "covered",
+      "relatedTitles": [
+        "爱奇艺：一季度总收入62.3亿元，会员收入环比增长",
+        "百度：一季度营收321亿元，AI业务收入136亿元",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "「宇石空间」完成5亿元A轮融资，今年计划交付三枚火箭，累计融资额已达10亿元｜36氪首发",
+        "对话万成云商：发文章≠GEO优化，大模型不是喂什么就推什么"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 15,
+      "status": "covered",
+      "relatedTitles": [
+        "商务部：正在抓紧筹划出台“人工智能+消费”政策体系",
+        "印度法院要求苹果在反垄断案中“配合”",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "信通院&清华提出FedRE：用「纠缠」搞定联邦学习三难困境 | CVPR 26",
+        "「宇石空间」完成5亿元A轮融资，今年计划交付三枚火箭，累计融资额已达10亿元｜36氪首发"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 25,
+      "status": "covered",
+      "relatedTitles": [
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "上交x创智x瑞金联合发布CX-Mind：胸片诊断进入“可验证推理”时代",
+        "8B模型做生物实验：实验步骤顺序不乱、剂量无幻觉｜ICLR 2026",
+        "信通院&清华提出FedRE：用「纠缠」搞定联邦学习三难困境 | CVPR 26",
+        "黄仁勋北京必吃榜我们都尝了！后海酒吧老板：他答应以后每年来一次"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 4,
+      "status": "covered",
+      "relatedTitles": [
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "腾讯 AI 设计智能体 Ardot 公测：一句话生成可编辑设计稿，一键转代码",
+        "8点1氪丨多款燃油车大降价，降幅最高近30%；蜜雪冰城上线黄仁勋同款饮品；“巴菲特慈善午餐”回归，获拍900万美元",
+        "科氪 | 对话韶音高层：开放式耳机，凭什么成为下一场颠覆TWS的“品类革命”？"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 2,
+      "status": "weak",
+      "relatedTitles": [
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "科氪 | 对话韶音高层：开放式耳机，凭什么成为下一场颠覆TWS的“品类革命”？"
+      ]
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 9,
+      "status": "covered",
+      "relatedTitles": [
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "对话万成云商：发文章≠GEO优化，大模型不是喂什么就推什么",
+        "一键生成韩国棒球AI视频模板爆火",
+        "阿里云推出HappyHorse视频生成模型",
+        "8点1氪丨多款燃油车大降价，降幅最高近30%；蜜雪冰城上线黄仁勋同款饮品；“巴菲特慈善午餐”回归，获拍900万美元"
+      ]
+    }
+  },
+  "backfillPlan": [
+    {
+      "priority": "high",
+      "gapType": "source",
+      "reason": "P0 官方源候选偏少，目前 2 条，可能导致日报缺少一手信号。",
+      "suggestedTools": [
+        "searchOfficialSources",
+        "searchAIHOTVirxact"
+      ],
+      "suggestedQueries": [
+        "OpenAI Anthropic xAI DeepMind GitHub Hugging Face official AI news"
+      ],
+      "expectedSourcePriority": [
+        "P0",
+        "P2"
+      ],
+      "action": "search_official",
+      "shouldBlockReport": false
+    },
+    {
+      "priority": "low",
+      "gapType": "freshness",
+      "reason": "抓取失败源较多，目前 4 个，可能导致候选池时效性不足。",
+      "suggestedTools": [
+        "searchAIHOTVirxact",
+        "searchManualHotspots"
+      ],
+      "suggestedQueries": [
+        "today AI official updates failed sources"
+      ],
+      "expectedSourcePriority": [
+        "P0",
+        "P1",
+        "P2"
+      ],
+      "action": "search_aihot",
+      "shouldBlockReport": false
+    },
+    {
+      "priority": "medium",
+      "gapType": "topic",
+      "reason": "AI 硬件 / 端侧 AI 覆盖为 weak，候选数 2，可能影响日报主题均衡。",
+      "suggestedTools": [
+        "searchOfficialSources",
+        "searchAIHOTVirxact"
+      ],
+      "suggestedQueries": [
+        "AI hardware edge AI latest",
+        "AI glasses AI PC on-device",
+        "端侧AI AI硬件"
+      ],
+      "expectedSourcePriority": [
+        "P0",
+        "P1"
+      ],
+      "action": "search_official",
+      "shouldBlockReport": false
+    }
+  ]
+}

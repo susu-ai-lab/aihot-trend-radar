@@ -1,0 +1,97 @@
+{
+  "agent": "Selection Evaluator",
+  "version": "v1",
+  "generatedAt": "2026-05-21T09:13:34.640Z",
+  "date": "2026-05-21",
+  "batch": "2030",
+  "reportPath": "/Users/susu/Desktop/Codex- Ai热点监控/reports/daily/2026-05-21-晚报.md",
+  "overallScore": 85,
+  "qualityLevel": "good",
+  "summary": "本次日报质量较好，可作为正式日报使用。",
+  "selectedCount": 10,
+  "top3": [
+    {
+      "title": "AI Agent定制化技术详解与算力基础设施扩张同步加速",
+      "source": "NVIDIA Developer Blog",
+      "sourcePriority": "P0",
+      "factCredibility": "A",
+      "field": "AI Agent / 算力基础设施 / 云计算",
+      "selectedLevel": "top3",
+      "url": "https://developer.nvidia.com/blog/mastering-agentic-techniques-ai-agent-customization/",
+      "learningHelp": "学习NLP、API调用、工作流编排等基础知识，为未来使用Agent定制工具做准备；理解Agent的不同定制层次（提示工程、微调、工具使用等）。",
+      "ordinaryRelation": "未来可能通过更智能的AI助手处理日常事务，例如更懂你的个人健康助理、更高效的文档处理工具，但目前这些技术仍处于平台建设阶段，普通人直接受益尚需时日。"
+    },
+    {
+      "title": "OpenAI生态扩展与产品更新潮：SageMaker兼容API、数学突破与开发者工具",
+      "source": "AWS Machine Learning Blog",
+      "sourcePriority": "P0",
+      "factCredibility": "A",
+      "field": "大模型/云服务",
+      "selectedLevel": "top3",
+      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-openai-compatible-api-support-for-amazon-sagemaker-ai-endpoints/",
+      "learningHelp": "学习REST API的基本概念、云上模型部署流程，以及如何用代码调用AI服务；这能帮你理解当前AI应用开发的底层逻辑。",
+      "ordinaryRelation": "普通人未来使用不同AI模型可以像用ChatGPT一样简单，无需为每个模型学一套新工具；虽然数学突破离生活较远，但它可能催生更强大的AI能力。"
+    },
+    {
+      "title": "Google I/O 2026：发布Gemini Omni、AI代理、世界模型等多项AI突破",
+      "source": "Google AI Blog",
+      "sourcePriority": "P0",
+      "factCredibility": "A",
+      "field": "AI 行业动态",
+      "selectedLevel": "top3",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/",
+      "learningHelp": "通过学习 Google I/O 的更新了解 AI 能力边界和发展方向，理解多模态交互的基本原理，思考 AI 代理如何分解并自动化任务，从而规划自己的技能升级方向。",
+      "ordinaryRelation": "普通人很快就能在 YouTube 上使用 AI 混音创作；未来可能通过谷歌的 AI 代理简化购物等日常任务，但高级功能（如复杂代理）仍需时间验证；AI 在科学领域的进展短期内对个人影响有限。"
+    }
+  ],
+  "watchlistCount": 7,
+  "issues": [
+    {
+      "code": "topic_coverage_gap",
+      "message": "Planner 发现主题覆盖弱或缺失。",
+      "severity": "medium",
+      "examples": [
+        "AI硬件:weak"
+      ]
+    },
+    {
+      "code": "high_quality_candidate_not_selected",
+      "message": "有高质量候选未进入 Top10，需要检查排序是否误伤。",
+      "severity": "low",
+      "examples": [
+        "Jensen Huang says he’s found a ‘brand new’ $200B market for Nvidia (100)",
+        "We’re announcing new community investments in Missouri. (100)",
+        "OpenAI claims it solved an 80-year-old math problem — for real this time (100)",
+        "A new experiment brings better group meetings to Google Beam (100)",
+        "Deepseek wants to take on Claude Code and OpenAI's Codex with \"Deepseek Code\" (99)"
+      ]
+    }
+  ],
+  "goodSignals": [
+    "Top3 没有 C/D 级低可信新闻。 ",
+    "Top3 事件分布没有明显重复刷屏。 ",
+    "Top3 普通人启发没有明显模板化表达。 "
+  ],
+  "nextImprovements": [
+    "若关键主题 weak/missing，优先用已有 P0/P1 RSS 和 AIHOT Virxact 补查，再进入排序。",
+    "高质量候选未入选时，检查是否被同主题重复新闻挤掉，必要时提升主题多样性规则。"
+  ],
+  "memoryLessons": {
+    "plannerLessons": [
+      "主题 weak/missing 时，Planner 应先补查已有 P0/P1 RSS、AIHOT Virxact 和本地库，再允许生成正式日报。"
+    ],
+    "selectionLessons": [
+      "candidateQualityScore 高但未入选的 P0/P1 新闻，应在 Evaluator 中触发复查，避免排序误伤。"
+    ],
+    "analysisLessons": [],
+    "sourceLessons": []
+  },
+  "checks": {
+    "hasTop3": true,
+    "lowCredibilityTop3": 0,
+    "p4OrUnknownTop3": 0,
+    "distinctTop3Fields": 3,
+    "genericLearningCount": 0,
+    "opinionTop3Count": 0
+  }
+}

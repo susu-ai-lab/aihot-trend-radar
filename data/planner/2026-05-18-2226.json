@@ -1,0 +1,256 @@
+{
+  "plannerVersion": "v2",
+  "generatedAt": "2026-05-18T14:26:18.695Z",
+  "sourceCoverage": {
+    "p0Official": 1,
+    "p0Social": 1,
+    "p1Authoritative": 12,
+    "p2Aihot": 10,
+    "p3Domestic": 15,
+    "p4Community": 12,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Qwen / 通义官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "甲子光年",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "硅星人",
+        "fetchMode": "webpage",
+        "status": "not_implemented",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "status": "fetch_failed",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "status": "fetch_failed",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 3/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 2/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/feed: attempt 3/3 failed: getaddrinfo ENOTFOUND www.geekpark.net"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "status": "fetch_failed",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 10,
+      "status": "covered",
+      "relatedTitles": [
+        "氪星晚报 ｜百度：一季度营收321亿元，AI业务收入136亿元；马斯克预计今年美国将广泛使用自动驾驶汽车；巨力索具旗下十余家企业已注销",
+        "番茄小说正推动 AI 动漫上院线，开放头部IP改编权限｜36氪独家",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "8B模型做生物实验：实验步骤顺序不乱、剂量无幻觉｜ICLR 2026",
+        "对话万成云商：发文章≠GEO优化，大模型不是喂什么就推什么"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 6,
+      "status": "covered",
+      "relatedTitles": [
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "腾讯 AI 设计智能体 Ardot 公测：一句话生成可编辑设计稿，一键转代码",
+        "阿里云推出HappyHorse视频生成模型",
+        "开源工具揭露AI API中转站安全风险与检测差异",
+        "Garry Tan发布的GBrain直接捅破个人AI天花板"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 8,
+      "status": "covered",
+      "relatedTitles": [
+        "重塑主流PC，第三代英特尔酷睿开启全民AI轻薄本时代",
+        "科士达：液冷相关产品当前形成收入占公司整体收入规模不到1%",
+        "670亿美元创下“史上最大电力收购案”，新纪元能源吞并道明尼能源剑指AI算力电网霸主",
+        "氪星晚报 ｜百度：一季度营收321亿元，AI业务收入136亿元；马斯克预计今年美国将广泛使用自动驾驶汽车；巨力索具旗下十余家企业已注销",
+        "科氪 | 性能极限与跨界尝试：红魔11S Pro系列深度体验"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 16,
+      "status": "covered",
+      "relatedTitles": [
+        "科士达：液冷相关产品当前形成收入占公司整体收入规模不到1%",
+        "氪星晚报 ｜百度：一季度营收321亿元，AI业务收入136亿元；马斯克预计今年美国将广泛使用自动驾驶汽车；巨力索具旗下十余家企业已注销",
+        "South Korea’s LetinAR is building optics behind AI glasses",
+        "番茄小说正推动 AI 动漫上院线，开放头部IP改编权限｜36氪独家",
+        "科氪 | 性能极限与跨界尝试：红魔11S Pro系列深度体验"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 13,
+      "status": "covered",
+      "relatedTitles": [
+        "科士达：液冷相关产品当前形成收入占公司整体收入规模不到1%",
+        "氪星晚报 ｜百度：一季度营收321亿元，AI业务收入136亿元；马斯克预计今年美国将广泛使用自动驾驶汽车；巨力索具旗下十余家企业已注销",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "信通院&清华提出FedRE：用「纠缠」搞定联邦学习三难困境 | CVPR 26",
+        "「宇石空间」完成5亿元A轮融资，今年计划交付三枚火箭，累计融资额已达10亿元｜36氪首发"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 24,
+      "status": "covered",
+      "relatedTitles": [
+        "重塑主流PC，第三代英特尔酷睿开启全民AI轻薄本时代",
+        "AI水论文封一年，署名连坐！arXiv最严新规来了，陶哲轩附议",
+        "South Korea’s LetinAR is building optics behind AI glasses",
+        "openJiuwen社区开源新招：重磅发布JiuwenSwarm，拉开群体智能“养蜂”序幕",
+        "华为“养”出半个具身智能创业圈"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 4,
+      "status": "covered",
+      "relatedTitles": [
+        "氪星晚报 ｜百度：一季度营收321亿元，AI业务收入136亿元；马斯克预计今年美国将广泛使用自动驾驶汽车；巨力索具旗下十余家企业已注销",
+        "科氪 | 性能极限与跨界尝试：红魔11S Pro系列深度体验",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "腾讯 AI 设计智能体 Ardot 公测：一句话生成可编辑设计稿，一键转代码"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 3,
+      "status": "covered",
+      "relatedTitles": [
+        "科士达：液冷相关产品当前形成收入占公司整体收入规模不到1%",
+        "科氪 | 性能极限与跨界尝试：红魔11S Pro系列深度体验",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI"
+      ]
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 10,
+      "status": "covered",
+      "relatedTitles": [
+        "氪星晚报 ｜百度：一季度营收321亿元，AI业务收入136亿元；马斯克预计今年美国将广泛使用自动驾驶汽车；巨力索具旗下十余家企业已注销",
+        "番茄小说正推动 AI 动漫上院线，开放头部IP改编权限｜36氪独家",
+        "科氪 | 性能极限与跨界尝试：红魔11S Pro系列深度体验",
+        "Agent、多模态、应用、算力一天看尽，峰会亮点在此｜5.20日，来现场一起AI",
+        "对话万成云商：发文章≠GEO优化，大模型不是喂什么就推什么"
+      ]
+    }
+  },
+  "backfillPlan": [
+    {
+      "priority": "high",
+      "gapType": "source",
+      "reason": "P0 官方源候选偏少，目前 1 条，可能导致日报缺少一手信号。",
+      "suggestedTools": [
+        "searchOfficialSources",
+        "searchAIHOTVirxact"
+      ],
+      "suggestedQueries": [
+        "OpenAI Anthropic xAI DeepMind GitHub Hugging Face official AI news"
+      ],
+      "expectedSourcePriority": [
+        "P0",
+        "P2"
+      ],
+      "action": "search_official",
+      "shouldBlockReport": false
+    },
+    {
+      "priority": "low",
+      "gapType": "freshness",
+      "reason": "抓取失败源较多，目前 4 个，可能导致候选池时效性不足。",
+      "suggestedTools": [
+        "searchAIHOTVirxact",
+        "searchManualHotspots"
+      ],
+      "suggestedQueries": [
+        "today AI official updates failed sources"
+      ],
+      "expectedSourcePriority": [
+        "P0",
+        "P1",
+        "P2"
+      ],
+      "action": "search_aihot",
+      "shouldBlockReport": false
+    }
+  ],
+  "filePath": "/Users/susu/Desktop/Codex- Ai热点监控/data/planner/2026-05-18-2226.json",
+  "backfillExecution": {
+    "executed": 1,
+    "addedCandidates": 5,
+    "unavailableTools": []
+  },
+  "unresolvedGaps": []
+}

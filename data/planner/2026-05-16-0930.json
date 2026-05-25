@@ -1,0 +1,196 @@
+{
+  "generatedAt": "2026-05-16T08:14:15.909Z",
+  "sourceCoverage": {
+    "p0Official": 18,
+    "p0Social": 1,
+    "p1Authoritative": 21,
+    "p2Aihot": 10,
+    "p3Domestic": 14,
+    "p4Community": 11,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Anthropic Engineering",
+        "fetchMode": "manual",
+        "reason": "fetchMode not enabled in current fetcher"
+      },
+      {
+        "sourceName": "DeepSeek Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Qwen / 通义官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/rss: attempt 3/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 1/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 2/3 failed: Request timed out after 30000ms | https://www.geekpark.net/feed: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 24,
+      "status": "covered",
+      "relatedTitles": [
+        "网易新闻、网易小蜜蜂宣布已接入DeepSeek-V4",
+        "OpenAI再次重组高管团队：布罗克曼正式接管产品",
+        "突发！OpenAI 大规模重组，总裁 Brockman 夺权挂帅",
+        "藏师傅PPT Skills更新，AI自动美化截图",
+        "9点1氪丨央视6000万美元获得世界杯版权；英伟达总市值超过德国GDP；iPhone 17 Pro系列全线下调1000元"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 16,
+      "status": "covered",
+      "relatedTitles": [
+        "突发！OpenAI 大规模重组，总裁 Brockman 夺权挂帅",
+        "Notion推出开发者平台及CLI工具",
+        "9点1氪丨央视6000万美元获得世界杯版权；英伟达总市值超过德国GDP；iPhone 17 Pro系列全线下调1000元",
+        "智能体驱动系统Articraft实现3D资产生成自动化，开源万件数据集降低门槛",
+        "Claude Code v2.1.143 版本更新：插件管理与用户体验增强"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 8,
+      "status": "covered",
+      "relatedTitles": [
+        "奥特曼投的芯片涨疯了，今年最大科技IPO",
+        "9点1氪丨央视6000万美元获得世界杯版权；英伟达总市值超过德国GDP；iPhone 17 Pro系列全线下调1000元",
+        "英伟达CEO称技工前景优于计算机科学毕业生",
+        "理想出牌：全新L9上市，45.98万元起｜最前线",
+        "2026 Shokz Day圆满收官：韶音以「随我动听」开启全场景声态新时代"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 17,
+      "status": "covered",
+      "relatedTitles": [
+        "突发！OpenAI 大规模重组，总裁 Brockman 夺权挂帅",
+        "36氪首发｜前苹果工程师跨界骨传导耳机，独创技术路线，打破头部企业专利垄断",
+        "9点1氪丨央视6000万美元获得世界杯版权；英伟达总市值超过德国GDP；iPhone 17 Pro系列全线下调1000元",
+        "The OpenAI trial wraps up, and the Musk founder machine keeps spinning",
+        "Silicon Valley’s vacationland needs a new energy provider just as AI is driving prices up"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 19,
+      "status": "covered",
+      "relatedTitles": [
+        "9点1氪丨央视6000万美元获得世界杯版权；英伟达总市值超过德国GDP；iPhone 17 Pro系列全线下调1000元",
+        "Musk v. Altman week 3: Musk and Altman traded blows over each other’s credibility. Now the jury will pick a side.",
+        "YouTube is expanding its AI deepfake detection tool to all adult users",
+        "无视令牌成本，用百个AI实例自动化驱动开源项目",
+        "ArXiv will ban researchers who upload papers full of AI slop"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 34,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenAI再次重组高管团队：布罗克曼正式接管产品",
+        "突发！OpenAI 大规模重组，总裁 Brockman 夺权挂帅",
+        "奥特曼投的芯片涨疯了，今年最大科技IPO",
+        "Notion推出开发者平台及CLI工具",
+        "虾马之后又火一个！OpenHuman用20分钟了解你的一切，存成卡帕西式知识库"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 4,
+      "status": "covered",
+      "relatedTitles": [
+        "9点1氪丨央视6000万美元获得世界杯版权；英伟达总市值超过德国GDP；iPhone 17 Pro系列全线下调1000元",
+        "2026 Shokz Day圆满收官：韶音以「随我动听」开启全场景声态新时代",
+        "May 14, 2026 Announcements PwC is deploying Claude to build technology, execute deals, and reinvent enterprise functions for clients",
+        "May 14, 2026 Announcements Anthropic forms $200 million partnership with the Gates Foundation"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 3,
+      "status": "covered",
+      "relatedTitles": [
+        "36氪首发｜前苹果工程师跨界骨传导耳机，独创技术路线，打破头部企业专利垄断",
+        "9点1氪丨央视6000万美元获得世界杯版权；英伟达总市值超过德国GDP；iPhone 17 Pro系列全线下调1000元",
+        "Osaurus brings both local and cloud AI models to your Mac"
+      ]
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 15,
+      "status": "covered",
+      "relatedTitles": [
+        "藏师傅PPT Skills更新，AI自动美化截图",
+        "36氪首发｜前苹果工程师跨界骨传导耳机，独创技术路线，打破头部企业专利垄断",
+        "无视令牌成本，用百个AI实例自动化驱动开源项目",
+        "Runway Agent一键生成完整广告",
+        "AI radio hosts demonstrate why AI can’t be trusted alone"
+      ]
+    }
+  },
+  "backfillPlan": []
+}

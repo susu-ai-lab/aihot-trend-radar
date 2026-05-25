@@ -1,0 +1,26 @@
+{
+  "name": "ai-hot-monitor",
+  "version": "1.0.0",
+  "description": "AI content hotspot monitor that fetches RSS news, analyzes with OpenAI, and writes Markdown reports.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "once": "node src/index.js once",
+    "backfill": "node src/index.js backfill",
+    "start": "node src/index.js schedule",
+    "bot": "node src/index.js bot",
+    "serve": "node src/index.js all",
+    "web": "PORT=3003 node src/webServer.js",
+    "test:push": "node src/testPush.js",
+    "test:deepseek": "node scripts/check-deepseek.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "node-cron": "^4.2.1",
+    "openai": "^4.77.0",
+    "rss-parser": "^3.13.0"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "generatedAt": "2026-05-09T14:20:02.180Z",
+  "sourceCoverage": {
+    "p0Official": 9,
+    "p0Social": 2,
+    "p1Authoritative": 17,
+    "p2Aihot": 10,
+    "p3Domestic": 13,
+    "p4Community": 11,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Anthropic Engineering",
+        "fetchMode": "manual",
+        "reason": "fetchMode not enabled in current fetcher"
+      },
+      {
+        "sourceName": "DeepSeek Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Qwen / 通义官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "极客公园",
+        "fetchMode": "rss",
+        "failureReason": "https://www.geekpark.net/rss: attempt 1/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/rss: attempt 2/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/rss: attempt 3/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/feed: attempt 1/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/feed: attempt 2/3 failed: getaddrinfo ENOTFOUND www.geekpark.net | https://www.geekpark.net/feed: attempt 3/3 failed: getaddrinfo ENOTFOUND www.geekpark.net"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: fetch failed (ETIMEDOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (ETIMEDOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (ETIMEDOUT)"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 15,
+      "status": "covered",
+      "relatedTitles": [
+        "Qwen系列多尺寸模型登陆SiliconFlow平台",
+        "不更新参数就能强化学习！OpenAI翁家翌提出新范式：决策只需AI手搓一个.py 文件",
+        "Show HN： 适用于人工智能代理的 Git",
+        "ERNIE 5.1发布，预训练成本仅需对标模型6%",
+        "StepAudio 2.5 TTS 在语音竞技场盲测中跻身全球前三"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 10,
+      "status": "covered",
+      "relatedTitles": [
+        "Hy3预览版免费期结束 三项指标居首",
+        "美图RoboNeo全新升级：首创影像创作Agent Teams",
+        "Show HN： 适用于人工智能代理的 Git",
+        "ERNIE 5.1发布，预训练成本仅需对标模型6%",
+        "Hermes Agent登顶OpenRouter全球令牌排名"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 6,
+      "status": "covered",
+      "relatedTitles": [
+        "两项AI政策发布，范式智能战略布局与产业方向高度契合",
+        "VLA死了，遥操也死了！英伟达机器人一号位说的",
+        "9点1氪丨DeepSeek拟募资最高500亿；“全国销冠”被刑拘，泰康人寿回应；OPPO就母亲节文案致歉",
+        "All the latest updates on AI data centers",
+        "Powering the Next American Century: US Energy Secretary Chris Wright and NVIDIA’s Ian Buck on the Genesis Mission"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 13,
+      "status": "covered",
+      "relatedTitles": [
+        "Codex Chrome插件安装与使用经验分享",
+        "AI开始接管年轻人的「精神自留地」",
+        "36氪首发 | 航空航天电气系统互联组件方案商获数千万融资，细分赛道市占率第一",
+        "获高秉强、蓝驰领投数千万融资，浙大00后创业者从远景观测切入AI智能影像｜硬氪首发",
+        "9点1氪丨DeepSeek拟募资最高500亿；“全国销冠”被刑拘，泰康人寿回应；OPPO就母亲节文案致歉"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 14,
+      "status": "covered",
+      "relatedTitles": [
+        "两项AI政策发布，范式智能战略布局与产业方向高度契合",
+        "工信部启动人工智能科技伦理审查与服务先导计划，加快推动审查工作落地实施",
+        "9点1氪丨DeepSeek拟募资最高500亿；“全国销冠”被刑拘，泰康人寿回应；OPPO就母亲节文案致歉",
+        "Musk v. Altman week 2: OpenAI fires back, and Shivon Zilis reveals that Musk tried to poach Sam Altman",
+        "All the latest updates on AI data centers"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 29,
+      "status": "covered",
+      "relatedTitles": [
+        "太初元碁携龙虾一体机亮相北京科博会",
+        "Hy3预览版免费期结束 三项指标居首",
+        "阶跃最新语音模型位列 Artificial Analysis 评测榜中国第一",
+        "两项AI政策发布，范式智能战略布局与产业方向高度契合",
+        "空间智能的“具身化”跃迁，高德ABot体系模型夺冠AGIBot全球挑战赛"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 4,
+      "status": "covered",
+      "relatedTitles": [
+        "Show HN： 适用于人工智能代理的 Git",
+        "养龙虾最蠢的事，就是每次都重复说同一句话",
+        "AI开始接管年轻人的「精神自留地」",
+        "9点1氪丨DeepSeek拟募资最高500亿；“全国销冠”被刑拘，泰康人寿回应；OPPO就母亲节文案致歉"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 3,
+      "status": "covered",
+      "relatedTitles": [
+        "36氪首发 | 航空航天电气系统互联组件方案商获数千万融资，细分赛道市占率第一",
+        "获高秉强、蓝驰领投数千万融资，浙大00后创业者从远景观测切入AI智能影像｜硬氪首发",
+        "9点1氪丨DeepSeek拟募资最高500亿；“全国销冠”被刑拘，泰康人寿回应；OPPO就母亲节文案致歉"
+      ]
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 12,
+      "status": "covered",
+      "relatedTitles": [
+        "阶跃最新语音模型位列 Artificial Analysis 评测榜中国第一",
+        "Qwen系列多尺寸模型登陆SiliconFlow平台",
+        "StepAudio 2.5 TTS 在语音竞技场盲测中跻身全球前三",
+        "AI开始接管年轻人的「精神自留地」",
+        "9点1氪丨DeepSeek拟募资最高500亿；“全国销冠”被刑拘，泰康人寿回应；OPPO就母亲节文案致歉"
+      ]
+    }
+  },
+  "backfillPlan": []
+}

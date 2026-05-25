@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2026-05-10T12:22:44.120Z",
+  "sourceCoverage": {
+    "p0Official": 9,
+    "p0Social": 2,
+    "p1Authoritative": 12,
+    "p2Aihot": 10,
+    "p3Domestic": 6,
+    "p4Community": 11,
+    "unknown": 0,
+    "skippedSources": [
+      {
+        "sourceName": "Anthropic Engineering",
+        "fetchMode": "manual",
+        "reason": "fetchMode not enabled in current fetcher"
+      },
+      {
+        "sourceName": "DeepSeek Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Kimi / Moonshot Official",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Qwen / 通义官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "腾讯混元官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智谱官方",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "Reuters AI",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "机器之心",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "晚点 LatePost",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      },
+      {
+        "sourceName": "智东西",
+        "fetchMode": "webpage",
+        "reason": "webpage source not implemented yet"
+      }
+    ],
+    "failedSources": [
+      {
+        "sourceName": "Hugging Face Blog",
+        "fetchMode": "rss",
+        "failureReason": "https://huggingface.co/blog/feed.xml: attempt 1/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 2/3 failed: Request timed out after 30000ms | https://huggingface.co/blog/feed.xml: attempt 3/3 failed: Request timed out after 30000ms"
+      },
+      {
+        "sourceName": "OpenAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: Status code 403; sitemap fallback used: https://openai.com/sitemap.xml",
+        "fallbackStatus": "sitemap_used:https://openai.com/sitemap.xml"
+      },
+      {
+        "sourceName": "xAI News",
+        "fetchMode": "webpage",
+        "failureReason": "webpage failed: fetch failed (UND_ERR_CONNECT_TIMEOUT); sitemap fallback failed: https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+        "fallbackStatus": "sitemap_failed:https://x.ai/sitemap.xml: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      }
+    ]
+  },
+  "topicCoverage": {
+    "大模型": {
+      "label": "大模型 / 模型公司格局",
+      "count": 14,
+      "status": "covered",
+      "relatedTitles": [
+        "OpenCode x Ring 2.6 1T限时免费开放",
+        "普通人如何用AI构建月入7万的一人公司：七个月行动路线图",
+        "Altman 或官宣 OpenAI 硬件；李想谈 L9 4 年才换代：汽车非手机，AI 帮助有限；多家车企否认「被约谈」",
+        "OncoAgent：一个用于隐私保护肿瘤临床决策支持的双层多智能体框架",
+        "帕累托代码：免费实验性编码路由工具"
+      ]
+    },
+    "Agent": {
+      "label": "Agent / 工作流自动化",
+      "count": 7,
+      "status": "covered",
+      "relatedTitles": [
+        "普通人如何用AI构建月入7万的一人公司：七个月行动路线图",
+        "Google 开放 Fitbit Air 的全新 Health API",
+        "OncoAgent：一个用于隐私保护肿瘤临床决策支持的双层多智能体框架",
+        "GPT-Realtime-2语音控制CRM集成方案",
+        "PlayStation sees AI as a ‘powerful tool’ to help make games"
+      ]
+    },
+    "算力": {
+      "label": "算力 / 芯片 / 数据中心",
+      "count": 6,
+      "status": "covered",
+      "relatedTitles": [
+        "Altman 或官宣 OpenAI 硬件；李想谈 L9 4 年才换代：汽车非手机，AI 帮助有限；多家车企否认「被约谈」",
+        "Google 开放 Fitbit Air 的全新 Health API",
+        "Nvidia has already committed $40B to equity AI deals this year",
+        "All the latest updates on AI data centers",
+        "Powering the Next American Century: US Energy Secretary Chris Wright and NVIDIA’s Ian Buck on the Genesis Mission"
+      ]
+    },
+    "商业化融资": {
+      "label": "商业化 / 融资 / 企业采购",
+      "count": 14,
+      "status": "covered",
+      "relatedTitles": [
+        "宇环数控：不生产航空航天产品的零部件",
+        "泰坦股份：高端电子布喷气织机尚处于研发阶段 未形成任何销售收入",
+        "普通人如何用AI构建月入7万的一人公司：七个月行动路线图",
+        "Ozon大中华区总裁Simon Huang：中国卖家，正在涌向俄罗斯｜专访",
+        "融资超亿元、割草机器人公司拿下数亿订单，瞄准庭院具身终端｜硬氪首发"
+      ]
+    },
+    "政策安全": {
+      "label": "政策 / 安全 / 监管",
+      "count": 10,
+      "status": "covered",
+      "relatedTitles": [
+        "Ozon大中华区总裁Simon Huang：中国卖家，正在涌向俄罗斯｜专访",
+        "Altman 或官宣 OpenAI 硬件；李想谈 L9 4 年才换代：汽车非手机，AI 帮助有限；多家车企否认「被约谈」",
+        "OncoAgent：一个用于隐私保护肿瘤临床决策支持的双层多智能体框架",
+        "Musk v. Altman week 2: OpenAI fires back, and Shivon Zilis reveals that Musk tried to poach Sam Altman",
+        "All the latest updates on AI data centers"
+      ]
+    },
+    "AI编程": {
+      "label": "AI 编程 / 开发者生态",
+      "count": 22,
+      "status": "covered",
+      "relatedTitles": [
+        "推出BlackBar菜单栏工具",
+        "OpenCode x Ring 2.6 1T限时免费开放",
+        "浙大校友用AI突破32年拉姆齐数下界",
+        "Lee Robinson 的 11 条求职建议",
+        "Google 开放 Fitbit Air 的全新 Health API"
+      ]
+    },
+    "AI办公": {
+      "label": "AI 办公 / 企业服务",
+      "count": 5,
+      "status": "covered",
+      "relatedTitles": [
+        "泰坦股份：高端电子布喷气织机尚处于研发阶段 未形成任何销售收入",
+        "Ozon大中华区总裁Simon Huang：中国卖家，正在涌向俄罗斯｜专访",
+        "融资超亿元、割草机器人公司拿下数亿订单，瞄准庭院具身终端｜硬氪首发",
+        "GPT-Realtime-2语音控制CRM集成方案",
+        "被 AI 重新激活的「无屏手环」，成了大厂争抢的运动健康新赛道"
+      ]
+    },
+    "AI硬件": {
+      "label": "AI 硬件 / 端侧 AI",
+      "count": 5,
+      "status": "covered",
+      "relatedTitles": [
+        "宇环数控：不生产航空航天产品的零部件",
+        "华为 Pura X Max 卖爆了，但「阔折叠」还只赢了一半",
+        "融资超亿元、割草机器人公司拿下数亿订单，瞄准庭院具身终端｜硬氪首发",
+        "Altman 或官宣 OpenAI 硬件；李想谈 L9 4 年才换代：汽车非手机，AI 帮助有限；多家车企否认「被约谈」",
+        "被 AI 重新激活的「无屏手环」，成了大厂争抢的运动健康新赛道"
+      ]
+    },
+    "多模态": {
+      "label": "多模态 / 语音 / 视频",
+      "count": 6,
+      "status": "covered",
+      "relatedTitles": [
+        "Altman 或官宣 OpenAI 硬件；李想谈 L9 4 年才换代：汽车非手机，AI 帮助有限；多家车企否认「被约谈」",
+        "GPT-Realtime-2语音控制CRM集成方案",
+        "Which AI Glasses Are Right For You?",
+        "Microsoft was worried OpenAI would run off to Amazon and ‘shit-talk’ Azure",
+        "Everybody wants to rule the AI world"
+      ]
+    }
+  },
+  "backfillPlan": []
+}
